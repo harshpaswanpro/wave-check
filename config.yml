@@ -1,0 +1,12 @@
+# Everything you can change without touching code
+min_applications: 2000    # ignore countries smaller than this in the starting year
+max_fall: 0.05            # check 1: no yearly fall worse than this in the last two years
+min_visa_share: 0.95      # check 2: grants divided by applications in the latest year
+big_drop: 0.10            # what counts as a big drop the year after
+boards: [India, Pakistan, Nepal, Nigeria, Turkey, Vietnam]
+# The UK does not ask these nationalities for proof of English
+no_english_test: [Antigua and Barbuda, Australia, "Bahamas, The", Barbados, Belize, Canada, Dominica, Grenada, Guyana, Ireland, Jamaica, Malta, New Zealand, St. Kitts and Nevis, St. Lucia, St. Vincent and the Grenadines, Trinidad and Tobago, United States]
+model:                    # example inputs for the Excel model. Replace them with real ones
+  need_a_test: 0.8        # share of applicants who need an English test
+  choose_us: 0.1          # share of those who pick your test
+  fee_usd: 200
