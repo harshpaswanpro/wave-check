@@ -1,0 +1,26 @@
+country,applications,change,worst_move,visa_share,calm,visas,passed,plan_low,plan_high
+Turkey,5766,0.0393,0.0393,0.9762,True,True,True,5539,6085
+Kuwait,5071,0.0124,0.0124,1.0032,True,True,True,4871,5352
+France,4061,0.0485,0.0216,0.9966,True,True,True,3901,4286
+Germany,3010,0.0172,0.0172,0.9927,True,True,True,2891,3177
+Taiwan,2936,-0.0307,-0.0347,1.0051,True,True,True,2820,3099
+Hong Kong,2904,-0.0048,-0.0048,1.0,True,True,True,2790,3065
+Italy,2647,0.0554,0.0154,0.9894,True,True,True,2543,2794
+Vietnam,2599,0.0359,0.0359,0.9811,True,True,True,2497,2743
+Spain,2546,0.0176,0.0176,0.9929,True,True,True,2446,2687
+Singapore,2199,-0.0274,-0.0274,1.0059,True,True,True,2112,2321
+China,78758,-0.0968,-0.1424,1.0009,False,True,False,61274,81215
+India,75606,-0.2554,-0.2554,0.919,False,False,False,58821,77965
+Nigeria,28295,-0.1265,-0.1265,0.689,False,False,False,22014,29178
+Nepal,17210,-0.2157,-0.2157,0.9254,False,False,False,13389,17747
+Pakistan,16720,-0.5849,-0.5849,0.6014,False,False,False,13008,17242
+Bangladesh,8167,-0.3486,-0.3486,0.6816,False,False,False,6354,8422
+Malaysia,4492,-0.068,-0.1203,1.0027,False,True,False,3495,4632
+Saudi Arabia,4057,-0.2045,-0.2045,0.9855,False,True,False,3156,4184
+Ghana,3457,-0.2411,-0.2411,0.6344,False,False,False,2690,3565
+South Korea,3095,-0.0641,-0.0641,1.0003,False,True,False,2408,3192
+Sri Lanka,2740,-0.3945,-0.3945,0.7237,False,False,False,2132,2825
+Thailand,2715,-0.1386,-0.1386,1.0,False,True,False,2112,2800
+Kenya,2587,-0.1573,-0.1573,0.7708,False,False,False,2013,2668
+Indonesia,2141,-0.1146,-0.2028,0.9972,False,True,False,1666,2208
+Japan,2113,-0.0267,-0.0634,1.0014,False,True,False,1644,2179

@@ -1,0 +1,1701 @@
+{
+ "total": {
+  "2021": 361774,
+  "2022": 462342,
+  "2023": 476674,
+  "2024": 392401,
+  "2025": 422863,
+  "2026": 341522
+ },
+ "boards": {
+  "India": {
+   "applications": [
+    77329,
+    127828,
+    136049,
+    94866,
+    101542,
+    75606
+   ],
+   "visa_shares": [
+    0.9727,
+    0.9889,
+    0.9685,
+    0.9656,
+    0.9703,
+    0.919
+   ],
+   "then": {
+    "worst_move": -0.3027,
+    "visa_share": 0.9703,
+    "calm": false,
+    "visas": true,
+    "passed": false
+   },
+   "now": {
+    "worst_move": -0.2554,
+    "visa_share": 0.919,
+    "calm": false,
+    "visas": false,
+    "passed": false
+   },
+   "change": -0.2554,
+   "canada": [
+    150700,
+    201040,
+    277890,
+    231235,
+    111655,
+    82035
+   ]
+  },
+  "Pakistan": {
+   "applications": [
+    13008,
+    24635,
+    33415,
+    35876,
+    40282,
+    16720
+   ],
+   "visa_shares": [
+    0.9374,
+    1.0033,
+    0.9813,
+    0.8929,
+    0.9089,
+    0.6014
+   ],
+   "then": {
+    "worst_move": 0.0736,
+    "visa_share": 0.9089,
+    "calm": true,
+    "visas": false,
+    "passed": false
+   },
+   "now": {
+    "worst_move": -0.5849,
+    "visa_share": 0.6014,
+    "calm": false,
+    "visas": false,
+    "passed": false
+   },
+   "change": -0.5849,
+   "canada": [
+    3110,
+    3900,
+    4905,
+    3905,
+    3355,
+    3825
+   ]
+  },
+  "Nepal": {
+   "applications": [
+    2411,
+    4044,
+    7863,
+    11483,
+    21943,
+    17210
+   ],
+   "visa_shares": [
+    0.983,
+    1.0015,
+    0.9887,
+    0.9491,
+    0.9339,
+    0.9254
+   ],
+   "then": {
+    "worst_move": 0.4604,
+    "visa_share": 0.9339,
+    "calm": true,
+    "visas": false,
+    "passed": false
+   },
+   "now": {
+    "worst_move": -0.2157,
+    "visa_share": 0.9254,
+    "calm": false,
+    "visas": false,
+    "passed": false
+   },
+   "change": -0.2157,
+   "canada": [
+    1330,
+    4870,
+    14450,
+    11975,
+    6250,
+    4165
+   ]
+  },
+  "Nigeria": {
+   "applications": [
+    22642,
+    51646,
+    51336,
+    19376,
+    32391,
+    28295
+   ],
+   "visa_shares": [
+    0.9955,
+    0.9688,
+    0.9804,
+    0.9789,
+    0.9174,
+    0.689
+   ],
+   "then": {
+    "worst_move": -0.6226,
+    "visa_share": 0.9174,
+    "calm": false,
+    "visas": false,
+    "passed": false
+   },
+   "now": {
+    "worst_move": -0.1265,
+    "visa_share": 0.689,
+    "calm": false,
+    "visas": false,
+    "passed": false
+   },
+   "change": -0.1265,
+   "canada": [
+    8440,
+    15245,
+    34340,
+    31305,
+    25800,
+    25985
+   ]
+  },
+  "Turkey": {
+   "applications": [
+    2560,
+    3097,
+    4169,
+    4529,
+    5548,
+    5766
+   ],
+   "visa_shares": [
+    0.9957,
+    0.9806,
+    0.9741,
+    0.9792,
+    0.9818,
+    0.9762
+   ],
+   "then": {
+    "worst_move": 0.0864,
+    "visa_share": 0.9818,
+    "calm": true,
+    "visas": true,
+    "passed": true
+   },
+   "now": {
+    "worst_move": 0.0393,
+    "visa_share": 0.9762,
+    "calm": true,
+    "visas": true,
+    "passed": true
+   },
+   "change": 0.0393,
+   "canada": [
+    3765,
+    3590,
+    4005,
+    3065,
+    2485,
+    2985
+   ]
+  },
+  "Vietnam": {
+   "applications": [
+    1161,
+    2320,
+    2319,
+    2270,
+    2509,
+    2599
+   ],
+   "visa_shares": [
+    1.0146,
+    0.9862,
+    0.9232,
+    0.8899,
+    0.9944,
+    0.9811
+   ],
+   "then": {
+    "worst_move": -0.0211,
+    "visa_share": 0.9944,
+    "calm": true,
+    "visas": true,
+    "passed": true
+   },
+   "now": {
+    "worst_move": 0.0359,
+    "visa_share": 0.9811,
+    "calm": true,
+    "visas": true,
+    "passed": true
+   },
+   "change": 0.0359,
+   "canada": [
+    9310,
+    9990,
+    11160,
+    10775,
+    9490,
+    10585
+   ]
+  }
+ },
+ "score": {
+  "passed": {
+   "cases": 33,
+   "drops": 5,
+   "share": 0.1515,
+   "low": -0.0394,
+   "middle": 0.0216,
+   "high": 0.0554
+  },
+  "failed": {
+   "cases": 44,
+   "drops": 19,
+   "share": 0.4318,
+   "low": -0.222,
+   "middle": -0.087,
+   "high": 0.0312
+  }
+ },
+ "by_year": {
+  "2023": {
+   "passed": {
+    "cases": 14,
+    "drops": 3,
+    "share": 0.2143,
+    "low": -0.0509,
+    "middle": 0.0251,
+    "high": 0.0726
+   },
+   "failed": {
+    "cases": 11,
+    "drops": 5,
+    "share": 0.4545,
+    "low": -0.4076,
+    "middle": -0.0938,
+    "high": -0.0272
+   }
+  },
+  "2024": {
+   "passed": {
+    "cases": 9,
+    "drops": 1,
+    "share": 0.1111,
+    "low": 0.0154,
+    "middle": 0.0292,
+    "high": 0.057
+   },
+   "failed": {
+    "cases": 17,
+    "drops": 3,
+    "share": 0.1765,
+    "low": -0.0347,
+    "middle": 0.1053,
+    "high": 0.3578
+   }
+  },
+  "2025": {
+   "passed": {
+    "cases": 10,
+    "drops": 1,
+    "share": 0.1,
+    "low": -0.0175,
+    "middle": 0.0174,
+    "high": 0.0384
+   },
+   "failed": {
+    "cases": 16,
+    "drops": 11,
+    "share": 0.6875,
+    "low": -0.2447,
+    "middle": -0.1479,
+    "high": -0.0896
+   }
+  }
+ },
+ "fastest": [
+  {
+   "country": "Nepal",
+   "before": 0.9109,
+   "after": -0.2157
+  },
+  {
+   "country": "Bangladesh",
+   "before": 0.7519,
+   "after": -0.3486
+  },
+  {
+   "country": "Nigeria",
+   "before": 0.6717,
+   "after": -0.1265
+  },
+  {
+   "country": "Ghana",
+   "before": 0.4419,
+   "after": -0.2411
+  },
+  {
+   "country": "Kenya",
+   "before": 0.3578,
+   "after": -0.1573
+  }
+ ],
+ "misses": [
+  {
+   "country": "India",
+   "year": 2024,
+   "change": -0.3027
+  },
+  {
+   "country": "Nigeria",
+   "year": 2024,
+   "change": -0.6226
+  },
+  {
+   "country": "Saudi Arabia",
+   "year": 2024,
+   "change": -0.202
+  },
+  {
+   "country": "Indonesia",
+   "year": 2025,
+   "change": -0.2028
+  },
+  {
+   "country": "Myanmar (Burma)",
+   "year": 2026,
+   "change": -0.7185
+  }
+ ],
+ "now": [
+  {
+   "country": "Turkey",
+   "applications": 5766,
+   "change": 0.0393,
+   "worst_move": 0.0393,
+   "visa_share": 0.9762,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 5539,
+   "plan_high": 6085
+  },
+  {
+   "country": "Kuwait",
+   "applications": 5071,
+   "change": 0.0124,
+   "worst_move": 0.0124,
+   "visa_share": 1.0032,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 4871,
+   "plan_high": 5352
+  },
+  {
+   "country": "France",
+   "applications": 4061,
+   "change": 0.0485,
+   "worst_move": 0.0216,
+   "visa_share": 0.9966,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 3901,
+   "plan_high": 4286
+  },
+  {
+   "country": "Germany",
+   "applications": 3010,
+   "change": 0.0172,
+   "worst_move": 0.0172,
+   "visa_share": 0.9927,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2891,
+   "plan_high": 3177
+  },
+  {
+   "country": "Taiwan",
+   "applications": 2936,
+   "change": -0.0307,
+   "worst_move": -0.0347,
+   "visa_share": 1.0051,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2820,
+   "plan_high": 3099
+  },
+  {
+   "country": "Hong Kong",
+   "applications": 2904,
+   "change": -0.0048,
+   "worst_move": -0.0048,
+   "visa_share": 1.0,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2790,
+   "plan_high": 3065
+  },
+  {
+   "country": "Italy",
+   "applications": 2647,
+   "change": 0.0554,
+   "worst_move": 0.0154,
+   "visa_share": 0.9894,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2543,
+   "plan_high": 2794
+  },
+  {
+   "country": "Vietnam",
+   "applications": 2599,
+   "change": 0.0359,
+   "worst_move": 0.0359,
+   "visa_share": 0.9811,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2497,
+   "plan_high": 2743
+  },
+  {
+   "country": "Spain",
+   "applications": 2546,
+   "change": 0.0176,
+   "worst_move": 0.0176,
+   "visa_share": 0.9929,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2446,
+   "plan_high": 2687
+  },
+  {
+   "country": "Singapore",
+   "applications": 2199,
+   "change": -0.0274,
+   "worst_move": -0.0274,
+   "visa_share": 1.0059,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "plan_low": 2112,
+   "plan_high": 2321
+  },
+  {
+   "country": "China",
+   "applications": 78758,
+   "change": -0.0968,
+   "worst_move": -0.1424,
+   "visa_share": 1.0009,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 61274,
+   "plan_high": 81215
+  },
+  {
+   "country": "India",
+   "applications": 75606,
+   "change": -0.2554,
+   "worst_move": -0.2554,
+   "visa_share": 0.919,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 58821,
+   "plan_high": 77965
+  },
+  {
+   "country": "Nigeria",
+   "applications": 28295,
+   "change": -0.1265,
+   "worst_move": -0.1265,
+   "visa_share": 0.689,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 22014,
+   "plan_high": 29178
+  },
+  {
+   "country": "Nepal",
+   "applications": 17210,
+   "change": -0.2157,
+   "worst_move": -0.2157,
+   "visa_share": 0.9254,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 13389,
+   "plan_high": 17747
+  },
+  {
+   "country": "Pakistan",
+   "applications": 16720,
+   "change": -0.5849,
+   "worst_move": -0.5849,
+   "visa_share": 0.6014,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 13008,
+   "plan_high": 17242
+  },
+  {
+   "country": "Bangladesh",
+   "applications": 8167,
+   "change": -0.3486,
+   "worst_move": -0.3486,
+   "visa_share": 0.6816,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 6354,
+   "plan_high": 8422
+  },
+  {
+   "country": "Malaysia",
+   "applications": 4492,
+   "change": -0.068,
+   "worst_move": -0.1203,
+   "visa_share": 1.0027,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 3495,
+   "plan_high": 4632
+  },
+  {
+   "country": "Saudi Arabia",
+   "applications": 4057,
+   "change": -0.2045,
+   "worst_move": -0.2045,
+   "visa_share": 0.9855,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 3156,
+   "plan_high": 4184
+  },
+  {
+   "country": "Ghana",
+   "applications": 3457,
+   "change": -0.2411,
+   "worst_move": -0.2411,
+   "visa_share": 0.6344,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 2690,
+   "plan_high": 3565
+  },
+  {
+   "country": "South Korea",
+   "applications": 3095,
+   "change": -0.0641,
+   "worst_move": -0.0641,
+   "visa_share": 1.0003,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 2408,
+   "plan_high": 3192
+  },
+  {
+   "country": "Sri Lanka",
+   "applications": 2740,
+   "change": -0.3945,
+   "worst_move": -0.3945,
+   "visa_share": 0.7237,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 2132,
+   "plan_high": 2825
+  },
+  {
+   "country": "Thailand",
+   "applications": 2715,
+   "change": -0.1386,
+   "worst_move": -0.1386,
+   "visa_share": 1.0,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 2112,
+   "plan_high": 2800
+  },
+  {
+   "country": "Kenya",
+   "applications": 2587,
+   "change": -0.1573,
+   "worst_move": -0.1573,
+   "visa_share": 0.7708,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "plan_low": 2013,
+   "plan_high": 2668
+  },
+  {
+   "country": "Indonesia",
+   "applications": 2141,
+   "change": -0.1146,
+   "worst_move": -0.2028,
+   "visa_share": 0.9972,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 1666,
+   "plan_high": 2208
+  },
+  {
+   "country": "Japan",
+   "applications": 2113,
+   "change": -0.0267,
+   "worst_move": -0.0634,
+   "visa_share": 1.0014,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "plan_low": 1644,
+   "plan_high": 2179
+  }
+ ],
+ "history": [
+  {
+   "country": "Bangladesh",
+   "year": 2023,
+   "worst_move": -0.2492,
+   "visa_share": 0.9681,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.3474,
+   "big_drop": true
+  },
+  {
+   "country": "China",
+   "year": 2023,
+   "worst_move": -0.109,
+   "visa_share": 1.0003,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0334,
+   "big_drop": false
+  },
+  {
+   "country": "France",
+   "year": 2023,
+   "worst_move": -0.031,
+   "visa_share": 1.003,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0196,
+   "big_drop": false
+  },
+  {
+   "country": "Germany",
+   "year": 2023,
+   "worst_move": -0.0497,
+   "visa_share": 0.9989,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0982,
+   "big_drop": false
+  },
+  {
+   "country": "Ghana",
+   "year": 2023,
+   "worst_move": 0.4147,
+   "visa_share": 0.8489,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.4721,
+   "big_drop": true
+  },
+  {
+   "country": "Hong Kong",
+   "year": 2023,
+   "worst_move": -0.2565,
+   "visa_share": 1.0018,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.4155,
+   "big_drop": true
+  },
+  {
+   "country": "India",
+   "year": 2023,
+   "worst_move": 0.0643,
+   "visa_share": 0.9685,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.3027,
+   "big_drop": true
+  },
+  {
+   "country": "Indonesia",
+   "year": 2023,
+   "worst_move": 0.0177,
+   "visa_share": 0.997,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0127,
+   "big_drop": false
+  },
+  {
+   "country": "Iran",
+   "year": 2023,
+   "worst_move": 0.681,
+   "visa_share": 0.9298,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.3997,
+   "big_drop": true
+  },
+  {
+   "country": "Italy",
+   "year": 2023,
+   "worst_move": -0.0035,
+   "visa_share": 1.013,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0697,
+   "big_drop": false
+  },
+  {
+   "country": "Japan",
+   "year": 2023,
+   "worst_move": -0.0155,
+   "visa_share": 0.9992,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.0394,
+   "big_drop": false
+  },
+  {
+   "country": "Kuwait",
+   "year": 2023,
+   "worst_move": 0.0321,
+   "visa_share": 1.0158,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0383,
+   "big_drop": false
+  },
+  {
+   "country": "Malaysia",
+   "year": 2023,
+   "worst_move": -0.1298,
+   "visa_share": 1.0002,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0938,
+   "big_drop": false
+  },
+  {
+   "country": "Nepal",
+   "year": 2023,
+   "worst_move": 0.6773,
+   "visa_share": 0.9887,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.4604,
+   "big_drop": false
+  },
+  {
+   "country": "Nigeria",
+   "year": 2023,
+   "worst_move": -0.006,
+   "visa_share": 0.9804,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.6226,
+   "big_drop": true
+  },
+  {
+   "country": "Pakistan",
+   "year": 2023,
+   "worst_move": 0.3564,
+   "visa_share": 0.9813,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0736,
+   "big_drop": false
+  },
+  {
+   "country": "Saudi Arabia",
+   "year": 2023,
+   "worst_move": -0.018,
+   "visa_share": 0.9887,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.202,
+   "big_drop": true
+  },
+  {
+   "country": "Singapore",
+   "year": 2023,
+   "worst_move": -0.0378,
+   "visa_share": 1.001,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0307,
+   "big_drop": false
+  },
+  {
+   "country": "South Korea",
+   "year": 2023,
+   "worst_move": -0.0711,
+   "visa_share": 0.996,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.0182,
+   "big_drop": false
+  },
+  {
+   "country": "Spain",
+   "year": 2023,
+   "worst_move": -0.11,
+   "visa_share": 1.0093,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.0939,
+   "big_drop": false
+  },
+  {
+   "country": "Sri Lanka",
+   "year": 2023,
+   "worst_move": 0.3756,
+   "visa_share": 0.9382,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.4241,
+   "big_drop": true
+  },
+  {
+   "country": "Taiwan",
+   "year": 2023,
+   "worst_move": 0.0219,
+   "visa_share": 0.9985,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.0548,
+   "big_drop": false
+  },
+  {
+   "country": "Thailand",
+   "year": 2023,
+   "worst_move": -0.0732,
+   "visa_share": 0.9976,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0803,
+   "big_drop": false
+  },
+  {
+   "country": "Turkey",
+   "year": 2023,
+   "worst_move": 0.2098,
+   "visa_share": 0.9741,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0864,
+   "big_drop": false
+  },
+  {
+   "country": "Vietnam",
+   "year": 2023,
+   "worst_move": -0.0004,
+   "visa_share": 0.9232,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.0211,
+   "big_drop": false
+  },
+  {
+   "country": "Bangladesh",
+   "year": 2024,
+   "worst_move": -0.3474,
+   "visa_share": 0.7843,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.7519,
+   "big_drop": false
+  },
+  {
+   "country": "China",
+   "year": 2024,
+   "worst_move": -0.0781,
+   "visa_share": 0.996,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.1424,
+   "big_drop": true
+  },
+  {
+   "country": "France",
+   "year": 2024,
+   "worst_move": -0.031,
+   "visa_share": 0.9755,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0216,
+   "big_drop": false
+  },
+  {
+   "country": "Germany",
+   "year": 2024,
+   "worst_move": -0.0497,
+   "visa_share": 0.9784,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0292,
+   "big_drop": false
+  },
+  {
+   "country": "Ghana",
+   "year": 2024,
+   "worst_move": -0.4721,
+   "visa_share": 0.9016,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.4419,
+   "big_drop": false
+  },
+  {
+   "country": "Hong Kong",
+   "year": 2024,
+   "worst_move": -0.4155,
+   "visa_share": 0.9927,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.2572,
+   "big_drop": false
+  },
+  {
+   "country": "India",
+   "year": 2024,
+   "worst_move": -0.3027,
+   "visa_share": 0.9656,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.0704,
+   "big_drop": false
+  },
+  {
+   "country": "Indonesia",
+   "year": 2024,
+   "worst_move": 0.0127,
+   "visa_share": 0.9954,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.2028,
+   "big_drop": true
+  },
+  {
+   "country": "Iran",
+   "year": 2024,
+   "worst_move": -0.3997,
+   "visa_share": 0.9546,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.2711,
+   "big_drop": true
+  },
+  {
+   "country": "Italy",
+   "year": 2024,
+   "worst_move": -0.0035,
+   "visa_share": 0.9741,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0154,
+   "big_drop": false
+  },
+  {
+   "country": "Japan",
+   "year": 2024,
+   "worst_move": -0.0394,
+   "visa_share": 0.9991,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.0634,
+   "big_drop": false
+  },
+  {
+   "country": "Kenya",
+   "year": 2024,
+   "worst_move": 0.1625,
+   "visa_share": 0.9076,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.3578,
+   "big_drop": false
+  },
+  {
+   "country": "Kuwait",
+   "year": 2024,
+   "worst_move": 0.0321,
+   "visa_share": 0.9903,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.057,
+   "big_drop": false
+  },
+  {
+   "country": "Malaysia",
+   "year": 2024,
+   "worst_move": -0.1298,
+   "visa_share": 0.9974,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.1203,
+   "big_drop": true
+  },
+  {
+   "country": "Nepal",
+   "year": 2024,
+   "worst_move": 0.4604,
+   "visa_share": 0.9491,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.9109,
+   "big_drop": false
+  },
+  {
+   "country": "Nigeria",
+   "year": 2024,
+   "worst_move": -0.6226,
+   "visa_share": 0.9789,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.6717,
+   "big_drop": false
+  },
+  {
+   "country": "Pakistan",
+   "year": 2024,
+   "worst_move": 0.0736,
+   "visa_share": 0.8929,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.1228,
+   "big_drop": false
+  },
+  {
+   "country": "Saudi Arabia",
+   "year": 2024,
+   "worst_move": -0.202,
+   "visa_share": 0.9727,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.0033,
+   "big_drop": false
+  },
+  {
+   "country": "Singapore",
+   "year": 2024,
+   "worst_move": -0.0133,
+   "visa_share": 0.9986,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0521,
+   "big_drop": false
+  },
+  {
+   "country": "South Korea",
+   "year": 2024,
+   "worst_move": -0.0711,
+   "visa_share": 0.9988,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": 0.0018,
+   "big_drop": false
+  },
+  {
+   "country": "Spain",
+   "year": 2024,
+   "worst_move": -0.0145,
+   "visa_share": 0.978,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.1245,
+   "big_drop": false
+  },
+  {
+   "country": "Sri Lanka",
+   "year": 2024,
+   "worst_move": -0.4241,
+   "visa_share": 0.9179,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.1874,
+   "big_drop": false
+  },
+  {
+   "country": "Taiwan",
+   "year": 2024,
+   "worst_move": -0.0548,
+   "visa_share": 0.9978,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0347,
+   "big_drop": false
+  },
+  {
+   "country": "Thailand",
+   "year": 2024,
+   "worst_move": -0.0803,
+   "visa_share": 0.9946,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0976,
+   "big_drop": false
+  },
+  {
+   "country": "Turkey",
+   "year": 2024,
+   "worst_move": 0.0864,
+   "visa_share": 0.9792,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.225,
+   "big_drop": false
+  },
+  {
+   "country": "Vietnam",
+   "year": 2024,
+   "worst_move": -0.0211,
+   "visa_share": 0.8899,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": 0.1053,
+   "big_drop": false
+  },
+  {
+   "country": "Bangladesh",
+   "year": 2025,
+   "worst_move": -0.3474,
+   "visa_share": 0.8892,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.3486,
+   "big_drop": true
+  },
+  {
+   "country": "China",
+   "year": 2025,
+   "worst_move": -0.1424,
+   "visa_share": 0.9935,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0968,
+   "big_drop": false
+  },
+  {
+   "country": "France",
+   "year": 2025,
+   "worst_move": 0.0196,
+   "visa_share": 1.007,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0485,
+   "big_drop": false
+  },
+  {
+   "country": "Germany",
+   "year": 2025,
+   "worst_move": 0.0292,
+   "visa_share": 0.9986,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0172,
+   "big_drop": false
+  },
+  {
+   "country": "Ghana",
+   "year": 2025,
+   "worst_move": -0.4721,
+   "visa_share": 0.8426,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.2411,
+   "big_drop": true
+  },
+  {
+   "country": "Hong Kong",
+   "year": 2025,
+   "worst_move": -0.4155,
+   "visa_share": 0.9945,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0048,
+   "big_drop": false
+  },
+  {
+   "country": "India",
+   "year": 2025,
+   "worst_move": -0.3027,
+   "visa_share": 0.9703,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.2554,
+   "big_drop": true
+  },
+  {
+   "country": "Indonesia",
+   "year": 2025,
+   "worst_move": -0.2028,
+   "visa_share": 0.9921,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.1146,
+   "big_drop": true
+  },
+  {
+   "country": "Italy",
+   "year": 2025,
+   "worst_move": 0.0154,
+   "visa_share": 1.002,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0554,
+   "big_drop": false
+  },
+  {
+   "country": "Japan",
+   "year": 2025,
+   "worst_move": -0.0634,
+   "visa_share": 0.9959,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0267,
+   "big_drop": false
+  },
+  {
+   "country": "Kenya",
+   "year": 2025,
+   "worst_move": 0.1625,
+   "visa_share": 0.8866,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.1573,
+   "big_drop": true
+  },
+  {
+   "country": "Kuwait",
+   "year": 2025,
+   "worst_move": 0.0383,
+   "visa_share": 0.9904,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0124,
+   "big_drop": false
+  },
+  {
+   "country": "Malaysia",
+   "year": 2025,
+   "worst_move": -0.1203,
+   "visa_share": 0.9932,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.068,
+   "big_drop": false
+  },
+  {
+   "country": "Myanmar (Burma)",
+   "year": 2025,
+   "worst_move": 0.1681,
+   "visa_share": 0.9704,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.7185,
+   "big_drop": true
+  },
+  {
+   "country": "Nepal",
+   "year": 2025,
+   "worst_move": 0.4604,
+   "visa_share": 0.9339,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.2157,
+   "big_drop": true
+  },
+  {
+   "country": "Nigeria",
+   "year": 2025,
+   "worst_move": -0.6226,
+   "visa_share": 0.9174,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.1265,
+   "big_drop": true
+  },
+  {
+   "country": "Pakistan",
+   "year": 2025,
+   "worst_move": 0.0736,
+   "visa_share": 0.9089,
+   "calm": true,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.5849,
+   "big_drop": true
+  },
+  {
+   "country": "Saudi Arabia",
+   "year": 2025,
+   "worst_move": -0.202,
+   "visa_share": 0.9837,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.2045,
+   "big_drop": true
+  },
+  {
+   "country": "Singapore",
+   "year": 2025,
+   "worst_move": 0.0307,
+   "visa_share": 0.9938,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.0274,
+   "big_drop": false
+  },
+  {
+   "country": "South Korea",
+   "year": 2025,
+   "worst_move": 0.0018,
+   "visa_share": 0.9879,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": -0.0641,
+   "big_drop": false
+  },
+  {
+   "country": "Spain",
+   "year": 2025,
+   "worst_move": 0.0939,
+   "visa_share": 1.0012,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0176,
+   "big_drop": false
+  },
+  {
+   "country": "Sri Lanka",
+   "year": 2025,
+   "worst_move": -0.4241,
+   "visa_share": 0.9364,
+   "calm": false,
+   "visas": false,
+   "passed": false,
+   "next_change": -0.3945,
+   "big_drop": true
+  },
+  {
+   "country": "Taiwan",
+   "year": 2025,
+   "worst_move": -0.0548,
+   "visa_share": 0.9964,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.0307,
+   "big_drop": false
+  },
+  {
+   "country": "Thailand",
+   "year": 2025,
+   "worst_move": -0.0976,
+   "visa_share": 0.9965,
+   "calm": false,
+   "visas": true,
+   "passed": false,
+   "next_change": -0.1386,
+   "big_drop": true
+  },
+  {
+   "country": "Turkey",
+   "year": 2025,
+   "worst_move": 0.0864,
+   "visa_share": 0.9818,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0393,
+   "big_drop": false
+  },
+  {
+   "country": "Vietnam",
+   "year": 2025,
+   "worst_move": -0.0211,
+   "visa_share": 0.9944,
+   "calm": true,
+   "visas": true,
+   "passed": true,
+   "next_change": 0.0359,
+   "big_drop": false
+  }
+ ],
+ "grid": [
+  {
+   "min_applications": 1000,
+   "max_fall": 0.0,
+   "min_visa_share": 0.9,
+   "passed_cases": 30,
+   "passed_share": 0.2333,
+   "failed_cases": 69,
+   "failed_share": 0.3623
+  },
+  {
+   "min_applications": 1000,
+   "max_fall": 0.0,
+   "min_visa_share": 0.95,
+   "passed_cases": 23,
+   "passed_share": 0.1304,
+   "failed_cases": 76,
+   "failed_share": 0.3816
+  },
+  {
+   "min_applications": 1000,
+   "max_fall": 0.05,
+   "min_visa_share": 0.9,
+   "passed_cases": 52,
+   "passed_share": 0.2115,
+   "failed_cases": 47,
+   "failed_share": 0.4468
+  },
+  {
+   "min_applications": 1000,
+   "max_fall": 0.05,
+   "min_visa_share": 0.95,
+   "passed_cases": 44,
+   "passed_share": 0.1591,
+   "failed_cases": 55,
+   "failed_share": 0.4545
+  },
+  {
+   "min_applications": 1000,
+   "max_fall": 0.1,
+   "min_visa_share": 0.9,
+   "passed_cases": 64,
+   "passed_share": 0.2188,
+   "failed_cases": 35,
+   "failed_share": 0.5143
+  },
+  {
+   "min_applications": 1000,
+   "max_fall": 0.1,
+   "min_visa_share": 0.95,
+   "passed_cases": 56,
+   "passed_share": 0.1786,
+   "failed_cases": 43,
+   "failed_share": 0.5116
+  },
+  {
+   "min_applications": 2000,
+   "max_fall": 0.0,
+   "min_visa_share": 0.9,
+   "passed_cases": 25,
+   "passed_share": 0.28,
+   "failed_cases": 52,
+   "failed_share": 0.3269
+  },
+  {
+   "min_applications": 2000,
+   "max_fall": 0.0,
+   "min_visa_share": 0.95,
+   "passed_cases": 19,
+   "passed_share": 0.1579,
+   "failed_cases": 58,
+   "failed_share": 0.3621
+  },
+  {
+   "min_applications": 2000,
+   "max_fall": 0.05,
+   "min_visa_share": 0.9,
+   "passed_cases": 40,
+   "passed_share": 0.225,
+   "failed_cases": 37,
+   "failed_share": 0.4054
+  },
+  {
+   "min_applications": 2000,
+   "max_fall": 0.05,
+   "min_visa_share": 0.95,
+   "passed_cases": 33,
+   "passed_share": 0.1515,
+   "failed_cases": 44,
+   "failed_share": 0.4318
+  },
+  {
+   "min_applications": 2000,
+   "max_fall": 0.1,
+   "min_visa_share": 0.9,
+   "passed_cases": 49,
+   "passed_share": 0.2245,
+   "failed_cases": 28,
+   "failed_share": 0.4643
+  },
+  {
+   "min_applications": 2000,
+   "max_fall": 0.1,
+   "min_visa_share": 0.95,
+   "passed_cases": 42,
+   "passed_share": 0.1667,
+   "failed_cases": 35,
+   "failed_share": 0.4857
+  },
+  {
+   "min_applications": 3000,
+   "max_fall": 0.0,
+   "min_visa_share": 0.9,
+   "passed_cases": 18,
+   "passed_share": 0.3333,
+   "failed_cases": 34,
+   "failed_share": 0.4412
+  },
+  {
+   "min_applications": 3000,
+   "max_fall": 0.0,
+   "min_visa_share": 0.95,
+   "passed_cases": 13,
+   "passed_share": 0.1538,
+   "failed_cases": 39,
+   "failed_share": 0.4872
+  },
+  {
+   "min_applications": 3000,
+   "max_fall": 0.05,
+   "min_visa_share": 0.9,
+   "passed_cases": 22,
+   "passed_share": 0.3636,
+   "failed_cases": 30,
+   "failed_share": 0.4333
+  },
+  {
+   "min_applications": 3000,
+   "max_fall": 0.05,
+   "min_visa_share": 0.95,
+   "passed_cases": 17,
+   "passed_share": 0.2353,
+   "failed_cases": 35,
+   "failed_share": 0.4857
+  },
+  {
+   "min_applications": 3000,
+   "max_fall": 0.1,
+   "min_visa_share": 0.9,
+   "passed_cases": 30,
+   "passed_share": 0.3333,
+   "failed_cases": 22,
+   "failed_share": 0.5
+  },
+  {
+   "min_applications": 3000,
+   "max_fall": 0.1,
+   "min_visa_share": 0.95,
+   "passed_cases": 25,
+   "passed_share": 0.24,
+   "failed_cases": 27,
+   "failed_share": 0.5556
+  }
+ ]
+}

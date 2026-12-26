@@ -1,0 +1,78 @@
+country,year,worst_move,visa_share,calm,visas,passed,next_change,big_drop
+Bangladesh,2023,-0.2492,0.9681,False,True,False,-0.3474,True
+China,2023,-0.109,1.0003,False,True,False,-0.0334,False
+France,2023,-0.031,1.003,True,True,True,0.0196,False
+Germany,2023,-0.0497,0.9989,True,True,True,0.0982,False
+Ghana,2023,0.4147,0.8489,True,False,False,-0.4721,True
+Hong Kong,2023,-0.2565,1.0018,False,True,False,-0.4155,True
+India,2023,0.0643,0.9685,True,True,True,-0.3027,True
+Indonesia,2023,0.0177,0.997,True,True,True,0.0127,False
+Iran,2023,0.681,0.9298,True,False,False,-0.3997,True
+Italy,2023,-0.0035,1.013,True,True,True,0.0697,False
+Japan,2023,-0.0155,0.9992,True,True,True,-0.0394,False
+Kuwait,2023,0.0321,1.0158,True,True,True,0.0383,False
+Malaysia,2023,-0.1298,1.0002,False,True,False,-0.0938,False
+Nepal,2023,0.6773,0.9887,True,True,True,0.4604,False
+Nigeria,2023,-0.006,0.9804,True,True,True,-0.6226,True
+Pakistan,2023,0.3564,0.9813,True,True,True,0.0736,False
+Saudi Arabia,2023,-0.018,0.9887,True,True,True,-0.202,True
+Singapore,2023,-0.0378,1.001,True,True,True,0.0307,False
+South Korea,2023,-0.0711,0.996,False,True,False,0.0182,False
+Spain,2023,-0.11,1.0093,False,True,False,0.0939,False
+Sri Lanka,2023,0.3756,0.9382,True,False,False,-0.4241,True
+Taiwan,2023,0.0219,0.9985,True,True,True,-0.0548,False
+Thailand,2023,-0.0732,0.9976,False,True,False,-0.0803,False
+Turkey,2023,0.2098,0.9741,True,True,True,0.0864,False
+Vietnam,2023,-0.0004,0.9232,True,False,False,-0.0211,False
+Bangladesh,2024,-0.3474,0.7843,False,False,False,0.7519,False
+China,2024,-0.0781,0.996,False,True,False,-0.1424,True
+France,2024,-0.031,0.9755,True,True,True,0.0216,False
+Germany,2024,-0.0497,0.9784,True,True,True,0.0292,False
+Ghana,2024,-0.4721,0.9016,False,False,False,0.4419,False
+Hong Kong,2024,-0.4155,0.9927,False,True,False,0.2572,False
+India,2024,-0.3027,0.9656,False,True,False,0.0704,False
+Indonesia,2024,0.0127,0.9954,True,True,True,-0.2028,True
+Iran,2024,-0.3997,0.9546,False,True,False,-0.2711,True
+Italy,2024,-0.0035,0.9741,True,True,True,0.0154,False
+Japan,2024,-0.0394,0.9991,True,True,True,-0.0634,False
+Kenya,2024,0.1625,0.9076,True,False,False,0.3578,False
+Kuwait,2024,0.0321,0.9903,True,True,True,0.057,False
+Malaysia,2024,-0.1298,0.9974,False,True,False,-0.1203,True
+Nepal,2024,0.4604,0.9491,True,False,False,0.9109,False
+Nigeria,2024,-0.6226,0.9789,False,True,False,0.6717,False
+Pakistan,2024,0.0736,0.8929,True,False,False,0.1228,False
+Saudi Arabia,2024,-0.202,0.9727,False,True,False,0.0033,False
+Singapore,2024,-0.0133,0.9986,True,True,True,0.0521,False
+South Korea,2024,-0.0711,0.9988,False,True,False,0.0018,False
+Spain,2024,-0.0145,0.978,True,True,True,0.1245,False
+Sri Lanka,2024,-0.4241,0.9179,False,False,False,0.1874,False
+Taiwan,2024,-0.0548,0.9978,False,True,False,-0.0347,False
+Thailand,2024,-0.0803,0.9946,False,True,False,-0.0976,False
+Turkey,2024,0.0864,0.9792,True,True,True,0.225,False
+Vietnam,2024,-0.0211,0.8899,True,False,False,0.1053,False
+Bangladesh,2025,-0.3474,0.8892,False,False,False,-0.3486,True
+China,2025,-0.1424,0.9935,False,True,False,-0.0968,False
+France,2025,0.0196,1.007,True,True,True,0.0485,False
+Germany,2025,0.0292,0.9986,True,True,True,0.0172,False
+Ghana,2025,-0.4721,0.8426,False,False,False,-0.2411,True
+Hong Kong,2025,-0.4155,0.9945,False,True,False,-0.0048,False
+India,2025,-0.3027,0.9703,False,True,False,-0.2554,True
+Indonesia,2025,-0.2028,0.9921,False,True,False,-0.1146,True
+Italy,2025,0.0154,1.002,True,True,True,0.0554,False
+Japan,2025,-0.0634,0.9959,False,True,False,-0.0267,False
+Kenya,2025,0.1625,0.8866,True,False,False,-0.1573,True
+Kuwait,2025,0.0383,0.9904,True,True,True,0.0124,False
+Malaysia,2025,-0.1203,0.9932,False,True,False,-0.068,False
+Myanmar (Burma),2025,0.1681,0.9704,True,True,True,-0.7185,True
+Nepal,2025,0.4604,0.9339,True,False,False,-0.2157,True
+Nigeria,2025,-0.6226,0.9174,False,False,False,-0.1265,True
+Pakistan,2025,0.0736,0.9089,True,False,False,-0.5849,True
+Saudi Arabia,2025,-0.202,0.9837,False,True,False,-0.2045,True
+Singapore,2025,0.0307,0.9938,True,True,True,-0.0274,False
+South Korea,2025,0.0018,0.9879,True,True,True,-0.0641,False
+Spain,2025,0.0939,1.0012,True,True,True,0.0176,False
+Sri Lanka,2025,-0.4241,0.9364,False,False,False,-0.3945,True
+Taiwan,2025,-0.0548,0.9964,False,True,False,-0.0307,False
+Thailand,2025,-0.0976,0.9965,False,True,False,-0.1386,True
+Turkey,2025,0.0864,0.9818,True,True,True,0.0393,False
+Vietnam,2025,-0.0211,0.9944,True,True,True,0.0359,False
