@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wave Check: which country's students can you count on?</title>
+<meta name="description" content="Six surfboards, six countries, 2.5 million real visa applications. Pick one, ride its wave into 2026 and see if it breaks.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Instrument+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#06324a;--foam:#f3fbfb;--coral:#e2452a;--teal:#08716f;--sun:#ffd23f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--foam);color:var(--ink);font:17px/1.5 "Instrument Sans","Segoe UI",system-ui,sans-serif}
+h1,h2,.big{font-family:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+#stage{position:relative;height:100svh;min-height:540px;overflow:hidden;background:linear-gradient(#3aa5e0,#c9f0f2 55%,#1cb3b0 56%,#e9d3a6 80%)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+nav{position:absolute;z-index:5;right:26px;top:18px;display:flex;gap:22px;font-weight:600}
+nav a{text-decoration:none;padding:6px 0}nav a:hover{text-decoration:underline}
+#intro{position:absolute;z-index:3;left:clamp(18px,4.2vw,64px);top:clamp(14px,3.4svh,36px);right:18px;display:grid;grid-template-columns:auto minmax(0,25em);gap:0 clamp(20px,3.4vw,54px);align-items:end;pointer-events:none}
+#intro>*{pointer-events:auto}
+#intro h1{font-size:clamp(4rem,min(11.2vw,20svh),10.5rem);line-height:.82;color:#fff;letter-spacing:-.01em;text-shadow:0 3px 0 #06324a55,0 0 40px #0a5f8855}
+#intro .t{padding-bottom:.5em}
+#intro p{margin:0 0 .35em;font-weight:600;font-size:clamp(1rem,1.35vw,1.22rem);line-height:1.4}
+#intro .src{font-size:.95rem}
+.ride nav,.done nav{display:none}
+.beach #res,.beach #say,.beach .yr{display:none}
+.ride #intro,.done #intro,.ride #picks,.done #picks,.ride #res{display:none}
+#picks button{position:absolute;z-index:4;left:0;top:0;font-weight:700;font-size:1.08rem;background:var(--foam);border-radius:30px;padding:8px 18px;transition:background .15s,color .15s;white-space:nowrap}
+#picks button:hover,#picks button.on{background:var(--ink);color:#fff}
+#say{position:absolute;z-index:4;left:clamp(18px,4.2vw,64px);top:clamp(16px,4svh,40px);pointer-events:none}
+#say .big{font-size:clamp(3.4rem,9vw,8rem);font-variant-numeric:tabular-nums;text-shadow:0 2px 0 #06324a22}
+#say p{margin:.45em 0 0;font-weight:700;font-size:clamp(1.05rem,1.6vw,1.4rem);color:var(--ink)}
+.done #say{display:none}
+#res{position:absolute;z-index:4;left:clamp(18px,4.2vw,64px);right:clamp(18px,4.2vw,64px);top:clamp(14px,3.4svh,36px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px clamp(20px,3vw,48px);align-items:center;animation:in .5s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+#num{font-size:clamp(5rem,min(15vw,27svh),14rem);line-height:.86;color:var(--teal);white-space:nowrap}
+#num.dn{color:var(--coral)}
+#res h2{font-size:clamp(1.6rem,2.9vw,2.7rem)}
+#res p{margin:.35em 0 0;max-width:34em;font-weight:600}
+#chk{list-style:none;margin:.55em 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600}
+#chk li::before{content:"✓";display:inline-grid;place-items:center;width:1.45em;height:1.45em;border-radius:50%;background:var(--teal);color:#fff;margin-right:.5em;font-weight:700;font-size:.9em}
+#chk li.no::before{content:"✕";background:#b8301a}
+.btn{background:var(--ink);color:#fff;font-weight:700;padding:12px 24px;border-radius:40px;text-decoration:none;display:inline-block;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#0a4a6b}
+.alt{font-weight:700;text-decoration:underline;padding:10px 6px}
+#res .b{display:flex;gap:16px;margin-top:.8em;align-items:center;flex-wrap:wrap}
+.yr{position:absolute;z-index:2;left:0;top:0;text-align:center;font-weight:700;line-height:1.1;pointer-events:none;white-space:nowrap;opacity:0;transition:opacity .3s;font-size:1.05rem}
+.yr b{display:block;font-size:1.3rem;font-variant-numeric:tabular-nums}
+#wash{position:absolute;z-index:6;inset:-12% -2%;background:radial-gradient(circle at 30px 0,transparent 29px,#fff 30px) 0 0/60px 60px repeat-x,linear-gradient(transparent 58px,#fff 58px);transform:translateY(110%);pointer-events:none}
+#wash.go{animation:wash .95s cubic-bezier(.5,.1,.4,1)}
+@keyframes wash{45%,58%{transform:translateY(0)}to{transform:translateY(-120%)}}
+.no #gl{display:none}
+/* the dive */
+#story{background:linear-gradient(#0d8c93,#0b6f86 18%,#07506e 45%,#06324a 75%,#04202f);color:#fff;padding:clamp(70px,9vw,120px) 0 clamp(70px,9vw,120px)}
+#story section{max-width:1120px;margin:0 auto clamp(90px,13vw,170px);padding:0 24px}
+#story h2{font-size:clamp(2.3rem,5.6vw,4.6rem);max-width:13em}
+#story section>p{font-size:1.17rem;max-width:36em;margin:1em 0 0}
+#story a{text-underline-offset:3px}
+.pair{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:14px}
+.pair li{display:grid;grid-template-columns:7.5em 1fr 1fr;align-items:center;font-weight:700;font-size:1.1rem}
+.pair div{display:flex;align-items:center;gap:10px}.pair div:nth-of-type(1){justify-content:flex-end;padding-right:3px}.pair div:nth-of-type(2){padding-left:3px;flex-direction:row}
+.pair i{height:32px;display:block;min-width:3px}
+.pair .u i{background:#5fe0d0;border-radius:16px 0 0 16px;order:2}.pair .d i{background:#ff8a70;border-radius:0 16px 16px 0}
+.pair .h{font-size:.95rem;font-weight:600;color:#bfe6ea}
+.fleet{display:grid;gap:34px;margin-top:40px}
+.fleet .big{font-size:clamp(2.4rem,5vw,3.8rem)}
+.fleet p{margin:.2em 0 .7em;font-size:1.1rem;max-width:40em}
+.fleet .r{display:flex;flex-wrap:wrap;gap:5px}.fleet .r i{width:13px;height:44px;border-radius:50% 50% 45% 45%/38% 38% 14% 14%;background:var(--c)}
+svg text{font-family:"Instrument Sans","Segoe UI",sans-serif;font-weight:700}
+.odds{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.odds .big{font-size:clamp(3rem,7vw,5.4rem)}
+.odds p{margin:.2em 0 1em;font-size:1.1rem;max-width:22em}
+.odds .r{display:flex;flex-wrap:wrap;gap:7px;max-width:400px}.odds .r i{width:24px;height:24px;border-radius:50%;background:#2c7f97}.odds .r i.x{background:#ff8a70}
+.can{border-collapse:collapse;margin-top:36px;width:100%;max-width:800px;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.can th,.can td{text-align:right;padding:13px 8px;border-bottom:1px solid #ffffff30}.can th:first-child{text-align:left}.can .big{font-size:1.7rem}.can .dn{color:#ffa792}.can .up{color:#74ecdc}
+.calls{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:30px}
+.calls li{display:grid;grid-template-columns:9rem 1fr;gap:20px}
+.calls .big{font-size:2.2rem;color:var(--sun)}
+.calls h3{margin:0;font-size:1.5rem;line-height:1.25}.calls p{margin:.3em 0 0;max-width:39em;font-size:1.08rem}
+footer{max-width:1120px;margin:auto;padding:0 24px}
+footer .row{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-bottom:30px;font-weight:600}
+footer .btn{background:var(--sun);color:var(--ink)}footer .btn:hover{background:#ffe07a}
+footer p{max-width:46em}
+@media(max-width:760px){
+nav{right:16px;top:10px;gap:14px;font-size:.88rem}nav a:nth-child(3){display:none}
+#intro{grid-template-columns:1fr;top:44px;right:16px}#intro h1{font-size:clamp(4.4rem,25vw,7rem)}#intro .t{padding:.8em 0 0}#intro p{font-size:1.04rem}
+#picks{position:absolute;z-index:4;left:12px;right:12px;bottom:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#picks button{position:static;transform:none!important;padding:12px 4px;font-size:1rem}
+#res{grid-template-columns:1fr;top:48px}#num{font-size:clamp(5rem,29vw,8rem)}#res p{font-size:1rem;line-height:1.4}#chk{flex-direction:column;gap:4px;font-size:.97rem}#res h2{font-size:1.7rem;margin-top:.15em}
+#say{top:52px}.yr{font-size:.8rem}.yr b{font-size:.95rem}.yr.v.mid{display:none}
+.pair li{grid-template-columns:5.4em 1fr 1fr;font-size:.95rem}.pair i{height:24px}
+.odds{grid-template-columns:1fr}.calls li{grid-template-columns:1fr;gap:4px}.can{font-size:1rem}.can .big{font-size:1.3rem}.can th,.can td{padding:11px 4px}
+.fleet .r i{width:9px;height:31px}
+}
+@media(max-height:700px) and (min-width:761px){#res p{font-size:.95rem;margin-top:.2em}#chk{font-size:.93rem}.btn{padding:9px 20px}#picks button{padding:6px 14px;font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#wash.go,#res{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<div id="stage" class="beach">
+<canvas id="gl" role="img" aria-label="A tropical beach with six surfboards in the sand and a wave breaking behind them"></canvas>
+<nav><a href="#story">The story</a><a href="evidence.html">All numbers</a><a href="https://github.com/harshpaswanpro/wave-check/blob/main/memo.md">Memo</a><a href="https://github.com/harshpaswanpro/wave-check">Code</a></nav>
+<div id="intro"><h1>Wave<br>Check</h1><div class="t"><p class="src" id="src"></p><p>You sell an English test to students going abroad. Each board is a country. Pick one and ride its wave into 2026.</p><p><a href="#call">Skip to the answer</a></p></div></div>
+<div id="picks" role="group" aria-label="Pick a country"></div>
+<div id="say" aria-hidden="true"><div class="big" id="cnt"></div><p id="cap"></p></div>
+<div id="res" aria-live="polite"><div class="big" id="num"></div><div><h2 id="ver"></h2><p id="why"></p><ul id="chk"></ul><div class="b"><button class="btn" id="best"></button><button class="alt" id="again">Back to the beach</button></div></div></div>
+<div id="wash"></div>
+</div>
+<div id="story">
+<section><h2>Last year's five fastest growers all shrank.</h2><p>Change in UK study visa applications. A boom is easy to spot and hard to keep.</p><ul class="pair" id="c1"></ul></section>
+<section><h2>Pakistan's fall was bigger than five steady countries put together.</h2><div class="fleet" id="c2"></div></section>
+<section><h2>Visas got harder to get.</h2><p>In September 2025 the UK <a href="https://www.tbsnews.net/explainer/why-are-uk-universities-restricting-recruitment-bangladeshi-pakistani-students-1302001">halved the refusal rate</a> a university may have, from 10% to 5%. Some universities then stopped recruiting in Pakistan and Bangladesh. This is visas granted as a share of applications. Some 2026 decisions may still be waiting.</p><div id="c3"></div></section>
+<section><h2>Two quick checks catch most big drops.</h2><p>Before you bet on a country, ask: did applications avoid a fall of more than 5% in the last two years? And did at least 95% of applicants get the visa? I tested this on <span id="n4"></span> past cases. Each dot is one country in one year. Orange means it fell more than 10% next.</p><div class="odds" id="c4"></div><p id="miss"></p></section>
+<section><h2>Canada does not always agree.</h2><p>So check each destination on its own. Canada counts study permits, including extensions by students already there, so compare direction and not size.</p><table class="can" id="c5"></table></section>
+<section id="call"><h2>Grow in Turkey first. Do not build on a boom.</h2><ol class="calls" id="c6"></ol></section>
+<footer><div class="row"><a class="btn" href="#stage" id="top">Ride again</a><a href="https://github.com/harshpaswanpro/wave-check/blob/main/memo.md">Read the 2-page memo</a><a href="evidence.html">See every number</a><a href="https://github.com/harshpaswanpro/wave-check/raw/main/outputs/market_model.xlsx">Get the Excel model</a><a href="https://github.com/harshpaswanpro/wave-check">Get the code</a></div>
+<p><b>What this can't tell you.</b> A visa application is not a test sale. Students choose between several tests, and some show their English in other ways. I set the two checks after looking at this data, so treat them as a warning light and not a forecast. 2026 figures are provisional.</p>
+<p>Data: <a href="https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-data-tables">Home Office immigration statistics</a> (Open Government Licence v3.0) and <a href="https://open.canada.ca/data/en/dataset/90115b00-f9b8-49e8-afa3-b4cff8facaee">IRCC study permits</a> (Open Government Licence, Canada). Years end in September. Made by Harsh Paswan with AI assistance. Not linked to any test company.</p></footer>
+</div>
+</main>
+<script>
+const D={"total":{"2021":361774,"2022":462342,"2023":476674,"2024":392401,"2025":422863,"2026":341522},"boards":{"India":{"applications":[77329,127828,136049,94866,101542,75606],"visa_shares":[0.9727,0.9889,0.9685,0.9656,0.9703,0.919],"then":{"worst_move":-0.3027,"visa_share":0.9703,"calm":false,"visas":true,"passed":false},"now":{"worst_move":-0.2554,"visa_share":0.919,"calm":false,"visas":false,"passed":false},"change":-0.2554,"canada":[150700,201040,277890,231235,111655,82035]},"Pakistan":{"applications":[13008,24635,33415,35876,40282,16720],"visa_shares":[0.9374,1.0033,0.9813,0.8929,0.9089,0.6014],"then":{"worst_move":0.0736,"visa_share":0.9089,"calm":true,"visas":false,"passed":false},"now":{"worst_move":-0.5849,"visa_share":0.6014,"calm":false,"visas":false,"passed":false},"change":-0.5849,"canada":[3110,3900,4905,3905,3355,3825]},"Nepal":{"applications":[2411,4044,7863,11483,21943,17210],"visa_shares":[0.983,1.0015,0.9887,0.9491,0.9339,0.9254],"then":{"worst_move":0.4604,"visa_share":0.9339,"calm":true,"visas":false,"passed":false},"now":{"worst_move":-0.2157,"visa_share":0.9254,"calm":false,"visas":false,"passed":false},"change":-0.2157,"canada":[1330,4870,14450,11975,6250,4165]},"Nigeria":{"applications":[22642,51646,51336,19376,32391,28295],"visa_shares":[0.9955,0.9688,0.9804,0.9789,0.9174,0.689],"then":{"worst_move":-0.6226,"visa_share":0.9174,"calm":false,"visas":false,"passed":false},"now":{"worst_move":-0.1265,"visa_share":0.689,"calm":false,"visas":false,"passed":false},"change":-0.1265,"canada":[8440,15245,34340,31305,25800,25985]},"Turkey":{"applications":[2560,3097,4169,4529,5548,5766],"visa_shares":[0.9957,0.9806,0.9741,0.9792,0.9818,0.9762],"then":{"worst_move":0.0864,"visa_share":0.9818,"calm":true,"visas":true,"passed":true},"now":{"worst_move":0.0393,"visa_share":0.9762,"calm":true,"visas":true,"passed":true},"change":0.0393,"canada":[3765,3590,4005,3065,2485,2985]},"Vietnam":{"applications":[1161,2320,2319,2270,2509,2599],"visa_shares":[1.0146,0.9862,0.9232,0.8899,0.9944,0.9811],"then":{"worst_move":-0.0211,"visa_share":0.9944,"calm":true,"visas":true,"passed":true},"now":{"worst_move":0.0359,"visa_share":0.9811,"calm":true,"visas":true,"passed":true},"change":0.0359,"canada":[9310,9990,11160,10775,9490,10585]}},"score":{"passed":{"cases":33,"drops":5,"share":0.1515,"low":-0.0394,"middle":0.0216,"high":0.0554},"failed":{"cases":44,"drops":19,"share":0.4318,"low":-0.222,"middle":-0.087,"high":0.0312}},"fastest":[{"country":"Nepal","before":0.9109,"after":-0.2157},{"country":"Bangladesh","before":0.7519,"after":-0.3486},{"country":"Nigeria","before":0.6717,"after":-0.1265},{"country":"Ghana","before":0.4419,"after":-0.2411},{"country":"Kenya","before":0.3578,"after":-0.1573}],"misses":[{"country":"India","year":2024,"change":-0.3027},{"country":"Nigeria","year":2024,"change":-0.6226},{"country":"Saudi Arabia","year":2024,"change":-0.202},{"country":"Indonesia","year":2025,"change":-0.2028},{"country":"Myanmar (Burma)","year":2026,"change":-0.7185}],"steady":[{"country":"Turkey","applications":5766,"change":0.0393},{"country":"Kuwait","applications":5071,"change":0.0124},{"country":"France","applications":4061,"change":0.0485},{"country":"Germany","applications":3010,"change":0.0172},{"country":"Taiwan","applications":2936,"change":-0.0307},{"country":"Hong Kong","applications":2904,"change":-0.0048},{"country":"Italy","applications":2647,"change":0.0554},{"country":"Vietnam","applications":2599,"change":0.0359},{"country":"Spain","applications":2546,"change":0.0176},{"country":"Singapore","applications":2199,"change":-0.0274}]};
+const $=s=>document.querySelector(s),K=Object.keys(D.boards),B=K.map(k=>D.boards[k]),nf=x=>Math.round(x).toLocaleString('en-US'),pc=x=>(x<0?'−':'+')+Math.round(Math.abs(x)*100)+'%',ps=x=>Math.round(x*100)+'%';
+/* ---------- story ---------- */
+$('#src').textContent=(Object.values(D.total).reduce((a,b)=>a+b)/1e6).toFixed(1)+' million real UK visa applications, 2021 to 2026';
+{const m=Math.max(...D.fastest.map(x=>x.before));$('#c1').innerHTML='<li class="h"><span></span><div>2025</div><div>2026</div></li>'+D.fastest.map(x=>`<li><span>${x.country}</span><div class="u"><i style="width:${68*x.before/m}%"></i><span>${pc(x.before)}</span></div><div class="d"><i style="width:${68*-x.after/m}%"></i><span>${pc(x.after)}</span></div></li>`).join('')}
+{const p=D.boards.Pakistan.applications,l=p[4]-p[5],f=['Turkey','Kuwait','France','Germany','Italy'].map(c=>D.steady.find(x=>x.country==c)),s=f.reduce((a,x)=>a+x.applications,0),r=(n,c)=>`<div class="r" aria-hidden="true" style="--c:${c}">${'<i></i>'.repeat(Math.round(n/500))}</div>`;
+$('#c2').innerHTML=`<div><div class="big">${nf(l)}</div><p>applications lost from Pakistan in one year. One board is 500 students.</p>${r(l,'#ff8a70')}</div><div><div class="big">${nf(s)}</div><p>applications from Turkey, Kuwait, France, Germany and Italy together in 2026. All five passed both checks.</p>${r(s,'#5fe0d0')}</div>`}
+{const tall=innerWidth<760,w=tall?380:1000,h=tall?400:420,L=8,Rr=tall?118:190,x=i=>L+i*(w-L-Rr)/3,y=v=>24+(1.0-v)*(h-70)/.45,c={Turkey:'#5fe0d0',India:'#ffd23f',Nigeria:'#ffb59f',Pakistan:'#ff8a70'};
+$('#c3').innerHTML=`<svg viewBox="0 0 ${w} ${h}" width="100%" style="margin-top:34px;overflow:visible" role="img" aria-label="Visa share from 2023 to 2026. Turkey stays at 98%. India falls to 92%, Nigeria to 69% and Pakistan to 60%.">${[2023,2024,2025,2026].map((t,i)=>`<line x1="${x(i)}" x2="${x(i)}" y1="14" y2="${h-34}" stroke="#fff" opacity=".18"/><text x="${x(i)}" y="${h-8}" fill="#cdebee" font-size="${tall?15:18}" text-anchor="${i?'middle':'start'}">${t}</text>`).join('')}<line x1="${L}" x2="${x(3)}" y1="${y(.95)}" y2="${y(.95)}" stroke="#fff" stroke-dasharray="3 7" opacity=".7"/>${Object.keys(c).map(k=>{const v=D.boards[k].visa_shares.slice(2);return `<polyline points="${v.map((q,i)=>x(i)+','+y(q)).join(' ')}" fill="none" stroke="${c[k]}" stroke-width="${tall?4:5}" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${x(3)}" cy="${y(v[3])}" r="${tall?6:8}" fill="${c[k]}"/><text x="${x(3)+(tall?13:18)}" y="${y(v[3])+(tall?5:8)}" fill="#fff" font-size="${tall?16:24}">${k} ${ps(v[3])}</text>`}).join('')}</svg><p style="margin:.6em 0 0;color:#cdebee">Dotted line: 95%, the second check below.</p>`}
+{const s=D.score;$('#n4').textContent=s.passed.cases+s.failed.cases;$('#c4').innerHTML=[['passed','Passed both checks'],['failed','Failed at least one']].map(([k,t])=>{const g=s[k];return `<div><div class="big">${g.drops} of ${g.cases}</div><p>${t}, then fell hard the next year (${ps(g.share)}).</p><div class="r" aria-hidden="true">${Array.from({length:g.cases},(_,i)=>`<i${i<g.drops?' class="x"':''}></i>`).join('')}</div></div>`}).join('');
+const w=D.misses.filter(m=>['India','Nigeria'].includes(m.country));$('#miss').textContent=`It is a warning light, not a crystal ball. It passed India and Nigeria in 2023, and both fell hard in 2024 (${w.map(m=>`${m.country} ${pc(m.change)}`).join(', ')}).`}
+$('#c5').innerHTML='<tr><th><th>UK applications<th>Canada permits</tr>'+K.map((k,i)=>{const c=B[i].canada,q=c[5]/c[4]-1,t=v=>`<td class="big ${v<0?'dn':'up'}">${pc(v)}</td>`;return `<tr><th scope="row">${k}</th>${t(B[i].change)}${t(q)}</tr>`}).join('');
+{const T=D.boards.Turkey,V=D.boards.Vietnam,I=D.boards.India;$('#c6').innerHTML=[['First','Grow in Turkey',`${nf(T.applications[5])} UK applications, up every year since 2021, and ${ps(T.visa_shares[5])} get the visa. It is the largest country that passes both checks and needs an English test.`],
+['Next','Enter Vietnam through Canada',`Only ${nf(V.applications[5])} UK applications, but ${nf(V.canada[5])} Canadian permits. Both went up in 2026.`],
+['Hold','Keep India, but plan for a range',`India is still ${ps(I.applications[5]/D.total[2026])} of all UK applications, even after a ${ps(-I.change)} fall. Plan for a low and a high case, not for growth.`],
+['Don\'t','Open fixed test centres on a boom','In Pakistan, Nigeria, Bangladesh and Nepal, use online tests and partners you can scale down. Look again when both checks pass.']].map(x=>`<li><div class="big">${x[0]}</div><div><h3>${x[1]}</h3><p>${x[2]}</p></div></li>`).join('')}
+/* ---------- game ---------- */
+const st=$('#stage'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let mode='beach',sel=-1,hov=-1,t0=0,now=performance.now()/1e3,pub=0,busy=false;
+$('#picks').innerHTML=K.map((k,i)=>`<button data-i="${i}">${k}</button>`).join('');
+const pb=[...document.querySelectorAll('#picks button')],yrs=[0,1,2,3,4,5].map(i=>{const a=document.createElement('div'),b=document.createElement('div');a.className='yr';b.className='yr v'+(i>0&&i<4?' mid':'');a.textContent=2021+i;b.innerHTML='<b></b>';st.append(a,b);return[a,b]});
+function set(m){mode=m;st.className=m+(gl?'':' no');now=performance.now()/1e3;t0=now;cam=null}
+function wash(f){if(still||!gl){f();return}busy=true;const w=$('#wash');w.classList.remove('go');void w.offsetWidth;w.classList.add('go');setTimeout(()=>{f();busy=false},470)}
+function ride(i){if(busy)return;sel=i;wash(()=>{set('ride');yrs.forEach(([a,b],j)=>{b.firstChild.textContent=nf(B[i].applications[j]);a.style.opacity=b.style.opacity=0});load(i);if(still||!gl)finish()})}
+function finish(){const b=B[sel],k=K[sel],a=b.applications,c=b.then,up=b.change>=0;const m=cam;mode='done';st.className='done'+(gl?'':' no');t0=now;cam=m;
+$('#num').textContent=pc(b.change);$('#num').className='big'+(up?'':' dn');$('#ver').textContent=up?`${k} kept rising.`:b.change<-.4?`${k}'s wave broke.`:b.change<-.2?`${k} dropped hard.`:`${k} slipped.`;
+$('#why').textContent=`${nf(a[4])} UK applications in 2025, then ${nf(a[5])} in 2026. What you could see before the ride:`;
+$('#chk').innerHTML=`<li class="${c.calm?'':'no'}">${c.calm?'No fall over 5% in two years':`Fell ${ps(-c.worst_move)} in one of the last two years`}</li><li class="${c.visas?'':'no'}">${ps(c.visa_share)} got the visa${c.visas?'':', needs 95%'}</li>`;
+const t=K.indexOf('Turkey'),v=K.indexOf('Vietnam');$('#best').textContent=sel==t||sel==v?'See the story':"Ride the data's pick";$('#best').onclick=()=>sel==t||sel==v?$('#story').scrollIntoView():ride(t);$('#best').focus({preventScroll:true})}
+$('#picks').onclick=e=>{const b=e.target.closest('[data-i]');if(b)ride(+b.dataset.i)};
+pb.forEach((b,i)=>{b.onpointerenter=b.onfocus=()=>hov=i;b.onpointerleave=b.onblur=()=>hov=-1});
+$('#again').onclick=()=>!busy&&wash(()=>{set('beach');load(-1);pb[Math.max(sel,0)].focus({preventScroll:true})});
+$('#top').onclick=()=>{set('beach');load(-1)};
+/* ---------- scene ---------- */
+const cv=$('#gl'),gl=cv.getContext('webgl2',{antialias:true,alpha:false,powerPreference:'high-performance'});
+if(!gl)st.classList.add('no');
+const nrm=v=>{const l=Math.hypot(...v)||1;return v.map(x=>x/l)},SUN=nrm([-.52,.50,-.62]);
+/* cross-section of the wave from back to front, unbroken and curling */
+const C0=[[-3.4,0],[-1.8,.2],[-.8,.66],[-.2,.95],[.0,1],[.09,.985],[.16,.94],[.21,.87],[.25,.77],[.29,.62],[.37,.42],[.58,.19],[1.0,.045],[1.8,0]],
+C1=[[-3.4,0],[-1.8,.22],[-.75,.72],[-.1,.99],[.38,1.0],[.80,.80],[.98,.47],[.88,.66],[.56,.84],[.17,.76],[.0,.44],[.16,.15],[.66,.03],[1.7,0]];
+const v2=a=>a.map(p=>`vec2(${p[0].toFixed(3)},${p[1].toFixed(3)})`).join(',');
+const GL=`#version 300 es
+precision highp float;precision highp sampler2D;precision highp sampler2DShadow;
+uniform mat4 uVP,uSM;uniform vec3 uE;uniform float uT,uShore,uSh;uniform sampler2D uN;uniform sampler2DShadow uS;
+uniform float uHs[6],uKs[6],uFs[6];uniform vec4 uW;
+const vec3 S=vec3(${SUN.map(x=>x.toFixed(5))}),SC=vec3(1.,.93,.80)*3.3,AM=vec3(.46,.62,.80)*.95;
+vec3 sky(vec3 d){float y=max(d.y,0.);vec3 c=mix(vec3(.74,.93,1.0),vec3(.05,.36,.95),pow(smoothstep(0.,.75,y),.55));float s=max(dot(d,S),0.);c+=vec3(1.,.86,.6)*(pow(s,7.)*.20+pow(s,60.)*.35+pow(s,2200.)*18.);return c;}
+vec3 clouds(vec3 c,vec3 d){float y=max(d.y,0.);vec2 q=d.xz/(y+.16)*.085+vec2(uT*.0011,.37);float a=textureLod(uN,q*vec2(.8,1.25),1.).r*.62+textureLod(uN,q*3.1+.2,1.).r*.27+textureLod(uN,q*9.+.4,1.).r*.11;float m=smoothstep(.555,.73,a)*smoothstep(.015,.11,y);float e=smoothstep(.56,.78,a);vec3 k=mix(vec3(1.6,1.58,1.52),vec3(.84,.92,1.05),e*.75)+vec3(.6,.5,.3)*pow(max(dot(d,S),0.),5.)*(1.-e);return mix(c,k,m*.93);}
+vec3 haze(vec3 c,vec3 p){vec3 v=p-uE;float l=length(v);return mix(c,vec3(.70,.90,1.0),1.-exp(-max(l-40.,0.)*.0019));}
+vec3 tone(vec3 x){x*=.60;x=(x*(2.51*x+.03))/(x*(2.43*x+.59)+.14);x=pow(clamp(x,0.,1.),vec3(1./2.2));float l=dot(x,vec3(.3,.59,.11));x=mix(vec3(l),x,1.16);return clamp(mix(x,x*x*(3.-2.*x),.22),0.,1.);}
+float shd(vec3 p,float b){if(uSh<.5)return 1.;vec4 q=uSM*vec4(p,1.);vec3 u=q.xyz*.5+.5;if(any(greaterThan(abs(q.xy),vec2(.99))))return 1.;float s=0.;for(int i=0;i<4;i++)s+=texture(uS,vec3(u.xy+(vec2(i&1,i>>1)-.5)/2048.*2.2,u.z-b));return s*.25;}
+float pick(float a[6],float x){float q=clamp((x-uW.x)/uW.y,0.,4.9999);int i=int(q);return mix(a[i],a[i+1],smoothstep(0.,1.,q-float(i)));}
+float hgt(float x){float h=pick(uHs,x);h*=1.+.05*sin(x*.31+uT*.5)+.03*sin(x*.83-uT*.7);h*=1.-smoothstep(uW.z,uW.z+uW.y*.75,x);if(uW.w>.5)h*=smoothstep(uW.x-uW.y*.9,uW.x-.3,x)*smoothstep(uW.x+uW.y*5.95,uW.x+uW.y*5.2,x);return h;}
+float crl(float x){return clamp(pick(uKs,x)+.13*sin(x*.33+uT*.8)+.07*sin(x*.9-uT*1.1),0.,1.);}
+`;
+const WV=`const vec2 A0[14]=vec2[14](${v2(C0)});const vec2 A1[14]=vec2[14](${v2(C1)});
+vec2 cp(int i,float k){return mix(A0[clamp(i,0,13)],A1[clamp(i,0,13)],k);}
+vec2 sec(float u,float k){float q=clamp(u,0.,.99999)*13.;int i=int(q);float f=q-float(i);vec2 a=cp(i-1,k),b=cp(i,k),c=cp(i+1,k),d=cp(i+2,k);return .5*(2.*b+(c-a)*f+(2.*a-5.*b+4.*c-d)*f*f+(3.*b-a-3.*c+d)*f*f*f);}
+vec3 wav(float x,float u){float h=hgt(x),k=crl(x);vec2 p=sec(u,k)*h;p.y=max(p.y,0.);return vec3(x,p.y+.02,p.x+sin(x*.13+1.)*.9+sin(x*.41)*.25);}
+`;
+const V0=GL+'const vec2 P[3]=vec2[3](vec2(-1,-1),vec2(3,-1),vec2(-1,3));uniform mat4 uI;out vec3 d;void main(){vec2 p=P[gl_VertexID];gl_Position=vec4(p,.99999,1);vec4 a=uI*vec4(p,1,1);d=a.xyz/a.w-uE;}';
+const F0=GL+'in vec3 d;out vec4 o;void main(){vec3 v=normalize(d);o=vec4(tone(clouds(sky(v),v)),1);}';
+/* sea and sand share one sheet */
+const V1=GL+'layout(location=0)in vec3 p;out vec3 w;void main(){w=p;if(uSh>.5)w.y=max(0.,(p.z-uShore)*.055);else w.z=p.z;gl_Position=uVP*vec4(w,1);}';
+const F1=GL+`in vec3 w;out vec4 o;void main(){vec3 v=normalize(uE-w);float l=distance(w,uE);vec4 a=texture(uN,w.xz*.023+uT*vec2(.004,.011)),b=texture(uN,w.xz*.11+uT*vec2(-.012,.021));
+ float edge=uShore+1.4*sin(w.x*.10+uT*.35)+.7*sin(w.x*.31-uT*.6)+1.7*sin(uT*.55)+(a.r-.5)*3.;float e=w.z-edge;
+ vec2 g=(a.gb-.5)*1.5+(b.gb-.5)*.75;g*=mix(1.,.30,smoothstep(20.,260.,l));vec3 n=normalize(vec3(g.x*.42,1.,g.y*.55));
+ vec3 r=reflect(-v,n);r.y=abs(r.y)+.02;float F=.02+.98*pow(1.-max(dot(n,v),0.),5.);
+ float dp=smoothstep(-2.,-46.,w.z-uShore);vec3 dee=mix(vec3(.10,.62,.60),vec3(.008,.20,.33),dp);if(uSh<.5)dee=mix(vec3(.02,.36,.42),vec3(.008,.17,.30),smoothstep(20.,-90.,w.z));
+ dee*=.85+.5*a.r;vec3 c=mix(dee,sky(normalize(r)),clamp(F,0.,.85));c+=SC*1.6*pow(max(dot(normalize(r),S),0.),380.);
+ if(uSh>.5){vec4 sn=texture(uN,w.xz*.31),sf=texture(uN,w.xz*1.7);vec3 sd=mix(vec3(.80,.63,.41),vec3(.93,.80,.58),sn.r)*(.86+.28*sf.r);vec3 sN=normalize(vec3((sn.g-.5)*.9+(sf.g-.5)*.5,1.,(sn.b-.5)*.9+(sf.b-.5)*.5));float s=shd(w,.0012);
+  float wet=smoothstep(4.6,.4,e);vec3 dry=sd*(SC*.62*max(dot(sN,S),0.)*s+AM*.62);vec3 wt=sd*.42*(SC*.6*max(dot(sN,S),0.)*s+AM*.6)+sky(reflect(-v,vec3(0,1,0)))*(.05+.6*pow(1.-max(v.y,0.),4.));vec3 sa=mix(dry,wt,wet);
+  float sh=smoothstep(-9.,0.,e);c=mix(c,sd*vec3(.55,.95,.88)*1.5,sh*.55);
+  float lace=smoothstep(.40,.62,texture(uN,w.xz*.16+vec2(0,uT*.02)).a+.32*smoothstep(-5.,0.,e)-.12);float fm=smoothstep(-7.,-.3,e)*lace+smoothstep(-.85,-.1,e);c=mix(c,vec3(2.2,2.3,2.25),clamp(fm,0.,1.)*.88);
+  c=mix(c,sa,smoothstep(-.05,.10,e));c=mix(c,sa*.72,smoothstep(.5,.0,e)*step(0.,e)*.5);}
+ else{float h=hgt(w.x),k=pick(uFs,w.x);float q=(w.z-h*.9)/(h*.9+1.);float m=k*smoothstep(2.6,.2,q)*smoothstep(.5,3.,h);float lace=smoothstep(.42,.66,texture(uN,w.xz*.07+vec2(0,-uT*.03)).a+m*.42-.12);c=mix(c,vec3(2.1,2.25,2.25),lace*m*.9);}
+ o=vec4(tone(haze(c,w)),1);}`;
+/* the wave */
+const V2=GL+WV+'layout(location=0)in vec3 p;uniform vec4 uR;out vec3 w,N;out vec4 q;void main(){float x=mix(uR.x,uR.y,p.x),u=p.y;w=wav(x,u);vec3 a=wav(x,u+.006)-wav(x,u-.006),b=wav(x+.12,u)-wav(x-.12,u);N=cross(a,b);if(dot(N,N)<1e-9)N=vec3(0,1,0);q=vec4(u,hgt(x),crl(x),pick(uFs,x));gl_Position=uVP*vec4(w,1);}';
+const F2=GL+`in vec3 w,N;in vec4 q;uniform vec4 uB;out vec4 o;void main(){float u=q.x,H=q.y;if(H<.12)discard;vec3 v=normalize(uE-w),n=normalize(N);float y=clamp(w.y/H,0.,1.);float l=distance(w,uE);
+ vec2 t=vec2(w.x*.055,u*1.7+uT*.075);vec4 a=texture(uN,t*vec2(1.,.55)),b=texture(uN,vec2(w.x*.19,u*2.6+uT*.16));vec2 g=(a.gb-.5)*1.1+(b.gb-.5)*.55;vec3 tu=normalize(cross(n,vec3(1,0,0)));n=normalize(n+vec3(1,0,0)*g.x*.40+tu*g.y*.28);
+ if(dot(n,v)<0.)n=normalize(n-1.05*dot(n,v)*v);
+ float front=smoothstep(.30,.42,u),under=smoothstep(.50,.60,u)*(1.-smoothstep(.70,.78,u))*q.z;
+ float thin=smoothstep(.25,.98,y)*front;vec3 body=mix(vec3(.004,.11,.17),vec3(.015,.36,.40),smoothstep(0.,.75,y));body=mix(body,vec3(.05,.86,.66),thin*thin*.80);body+=vec3(.06,.50,.34)*thin*pow(max(dot(-v,S),0.),2.)*1.5;body*=.80+.55*a.r;body*=1.-under*.30;
+ vec3 r=reflect(-v,n);float F=.02+.98*pow(1.-max(dot(n,v),0.),5.);vec3 rf=r.y>0.?sky(normalize(r)):vec3(.03,.33,.38);vec3 c=mix(body,rf,clamp(F,0.,.8));c+=SC*1.5*pow(max(dot(r,S),0.),240.);
+ /* foam: lace drawn up the face, torn lip, white water at the foot */
+ float br=q.w;float la=texture(uN,vec2(w.x*.085,u*1.15+uT*.10)).a,lb=texture(uN,vec2(w.x*.26,u*2.9+uT*.2)).a,fr=texture(uN,w.xy*.45+vec2(uT*.05,uT*.5)).r;
+ float pat=texture(uN,vec2(w.x*.021+.3,u*.45+uT*.015)).r;float veins=smoothstep(.80,.97,la*.80+lb*.20+(pat-.5)*.5-.10*smoothstep(.1,.9,y))*smoothstep(.47,.60,u)*(.25+.45*smoothstep(.85,.15,y));
+ float lip=smoothstep(.07,0.,abs(u-.445)-.012)*smoothstep(.42,.66,lb*.45+fr*.75+.10*q.z)*(.30+.70*q.z);
+ float tip=smoothstep(.055,.0,abs(u-.475))*smoothstep(.12,.5,q.z)*smoothstep(.30,.5,fr+lb*.3);
+ float foot=smoothstep(.80,.92,u)*smoothstep(1.,.95,u)*smoothstep(.40,.64,lb*.5+fr*.35+la*.25+.12*q.z)*smoothstep(.15,.8,q.z);
+ float wh=br*smoothstep(.30,.46,u)*smoothstep(.22,.60,lb*.55+fr*.5+br*.36-.12);
+ float tr=0.;if(uB.w>0.){float dx=uB.x-w.x;float wd=.018+.010*dx;tr=step(0.,dx)*exp(-dx*.16)*smoothstep(wd,wd*.3,abs(u-uB.y-.006*dx))*smoothstep(.25,.55,lb*.7+fr*.5);}
+ float f=clamp(max(max(max(veins,lip),max(tip,foot)),max(wh,tr)),0.,1.);vec3 fn=normalize(n+vec3(fr-.5,lb-.4,la-.5)*1.1);vec3 fc=vec3(.90,.95,.96)*(SC*(.20+.52*max(dot(fn,S)*.5+.5,0.))+AM*.72)*(.72+.45*fr);c=mix(c,fc,f*.94);
+ o=vec4(tone(haze(c,w)),1);}`;
+/* palms, islands, boards */
+const V3=GL+`layout(location=0)in vec3 p;layout(location=1)in vec3 n;layout(location=2)in vec2 t;layout(location=3)in vec4 i;layout(location=4)in vec4 j;out vec3 w,N,L;out vec2 u;flat out vec2 m;
+ void main(){vec3 q=p*i.w;float c=cos(j.x),s=sin(j.x);mat3 r=mat3(c,0,-s,0,1,0,s,0,c);L=p;q=r*q;float k=clamp(p.y,0.,1.3);q.x+=k*k*i.w*(j.z+.018*sin(uT*1.1+i.x)+(j.w>2.5?.012*sin(uT*3.3+p.x*9.+i.x):0.));w=q+i.xyz;N=r*n;u=t;m=vec2(j.w,j.y);gl_Position=uVP*vec4(w,1);}`;
+const F3=GL+`in vec3 w,N,L;in vec2 u;flat in vec2 m;uniform float uP;out vec4 o;void main(){if(m.x>2.5){float x=abs(u.x-.5)*2.;if(x>.10&&(fract(u.y*19.-x*.9)>.66||x>sin(clamp(u.y,0.,1.)*2.9+.22)))discard;}if(uP>.5){o=vec4(1);return;}
+ vec3 n=normalize(N),v=normalize(uE-w),k;float tr=0.;if(m.x>2.5){k=mix(vec3(.025,.09,.018),vec3(.12,.23,.035),u.y*u.y+.2*fract(m.y*7.));tr=1.;if(!gl_FrontFacing)n=-n;}else{k=vec3(.42,.33,.25)*(.6+.5*step(.28,fract(L.y*26.)))*(.8+.4*texture(uN,vec2(u.x,L.y*3.)).r);}
+ float s=shd(w,.0016),d=dot(n,S);vec3 x=k*(SC*(max(d,0.)*.85+tr*(.12+.75*max(-d,0.)))*s+AM*(.75+.25*n.y));x+=vec3(.5,.6,.6)*tr*pow(max(dot(reflect(-v,n),S),0.),14.)*.5*s;o=vec4(tone(haze(x,w)),1);}`;
+const V4=GL+'layout(location=0)in vec3 p;layout(location=1)in vec3 n;out vec3 w,N;void main(){w=p;N=n;gl_Position=uVP*vec4(p,1);}';
+const F4=GL+`in vec3 w,N;out vec4 o;void main(){vec3 n=normalize(N);vec4 a=texture(uN,vec2(w.x+w.z*.6,w.y*.8)*.035),b=texture(uN,vec2(w.x*.8-w.z+w.y*.45,w.y*.7+w.x*.3)*.05);float st=smoothstep(.78,.40,n.y+(a.r-.5)*.8);vec3 g=mix(vec3(.018,.085,.022),vec3(.10,.21,.035),b.r*1.1-.1),r=mix(vec3(.34,.31,.27),vec3(.62,.56,.47),a.r)*(.6+.7*b.r);vec3 k=mix(g,r,st*smoothstep(.30,.62,b.a+.25));k=mix(vec3(.18,.15,.11),k,smoothstep(0.,2.4,w.y));n=normalize(n+vec3(b.g-.5,b.r-.5,b.b-.5)*.28);vec3 x=k*(SC*max(dot(n,S)*.8+.2,0.)+AM*1.0);vec3 v=w-uE;float l=length(v);x=mix(x,vec3(.56,.83,1.0),1.-exp(-l*.0016));o=vec4(tone(x),1);}`;
+const V5=GL+'layout(location=0)in vec3 p;layout(location=1)in vec3 n;uniform mat4 uM;out vec3 w,N,L;void main(){vec4 a=uM*vec4(p,1);w=a.xyz;N=mat3(uM)*n;L=p;gl_Position=uVP*a;}';
+const F5=GL+`in vec3 w,N,L;uniform float uP,uId,uGl;out vec4 o;
+ vec3 art(float id,vec2 p){vec3 W=vec3(.93,.90,.82);float a=abs(p.x);
+  if(id<.5){vec3 A=vec3(.94,.36,.02);float d=length(p-vec2(0,1.05));float r=floor(d*4.2);return p.y>3.05?A:(d<1.45?(mod(r,2.)<.5?vec3(.75,.06,.03):vec3(.98,.62,.06)):W);}
+  if(id<1.5){vec3 A=vec3(.0,.20,.12);float z=p.y+a*1.6;return z>1.2&&z<1.55||z>1.85&&z<2.02?W:(z>1.55&&z<1.85?vec3(.55,.78,.12):A);}
+  if(id<2.5){vec3 A=vec3(.80,.02,.20);float m=abs(fract(p.x*2.2+.5)-.5)*.62;float z=p.y-m;return z<.95?A:(z<1.2?W:(z<1.55?vec3(.98,.45,.40):(z<1.8?W:(p.y>3.35?A:W))));}
+  if(id<3.5){vec3 A=vec3(.02,.13,.55);return a<.075?W:(a<.15?vec3(.95,.55,.05):(p.y>2.9||p.y<.75?A:mix(A,vec3(.05,.42,.85),step(.24,a))));}
+  if(id<4.5){vec3 A=vec3(.86,.045,.02);float z=p.y*.8+p.x*1.15;float f=fract(z*.72);return z>1.&&z<2.75?(f<.36?W:(f<.5?vec3(.03,.16,.28):A)):A;}
+  vec3 A=vec3(.99,.66,.02);vec2 q=vec2(p.x,p.y-2.0);float d=length(q*vec2(1.,.72));return d<.30?W:(d<.36?vec3(.02,.30,.34):(p.y<1.0&&fract(p.y*3.4)<.42?vec3(.02,.46,.46):A));}
+ void main(){if(uP>.5){o=vec4(1);return;}vec3 n=normalize(N),v=normalize(uE-w);if(dot(n,v)<0.)n=-n;vec3 k=uId>8.?vec3(.05):art(uId,L.xy);if(uId<8.)k*=1.-.35*smoothstep(.010,.004,abs(L.x));
+ float s=shd(w,.0014);float d=dot(n,S);vec3 x=k*(SC*(max(d,0.)*.85+.05)*s+AM*(.78+.22*n.y)+vec3(.55,.42,.26)*.55*max(-n.y*.4+.5,0.))*1.5;vec3 r=reflect(-v,n);float F=.04+.96*pow(1.-max(dot(n,v),0.),5.);x=mix(x,sky(normalize(vec3(r.x,abs(r.y),r.z)))*1.1,F*.62);x+=SC*1.4*pow(max(dot(r,S),0.),130.)*s;x+=k*uGl*.8;o=vec4(tone(haze(x,w)),1);}`;
+/* spray */
+const V6=GL+WV+`uniform vec4 uR,uB;uniform float uA;out vec2 c;out float a;float h1(float n){return fract(sin(n*91.345)*47453.5453);}
+ void main(){float i=float(gl_InstanceID),id=i+.5;vec2 q=vec2(gl_VertexID&1,gl_VertexID>>1)*2.-1.;c=q;float per=1.1+h1(id)*1.3,ph=uT/per+h1(id*3.1),f=fract(ph),e=floor(ph)*7.13+id;float sz,x;vec3 p;
+ if(i<150.&&uB.w>0.){x=uB.x-.3-h1(e)*1.6;p=wav(x,uB.y-.012);p+=vec3(-f*2.6,f*(2.6+2.4*h1(e+2.))-f*f*4.6,f*2.1*(h1(e+4.)))*per*.55;a=(1.-f)*.55*uB.w;sz=.10+.42*f;}
+ else{x=mix(uR.x,uR.y,h1(e));float H=hgt(x),k=crl(x),b=pick(uFs,x);bool lo=h1(e+9.)<b*.75;p=wav(x,lo?.62+.25*h1(e+5.):.425);if(lo)p.z+=H*.35;float g=f*per;p+=vec3((h1(e+1.)-.3)*1.2*g,(1.0+2.6*h1(e+2.))*g*(.5+.09*H)-1.7*g*g,(lo?1.6:-2.4)*g*h1(e+3.));a=(1.-f)*smoothstep(0.,.12,f)*(lo?.62:.42*k)*smoothstep(1.,4.,H);sz=(lo?.30:.10)+(.25+h1(e+6.)*.85)*f*(.35+.06*H);}
+ a*=uA;vec4 o=uVP*vec4(p,1.);o.xy+=q*sz*vec2(uVP[0][0],length(vec3(uVP[0][1],uVP[1][1],uVP[2][1])));gl_Position=o;}`;
+const F6=GL+'in vec2 c;in float a;out vec4 o;void main(){float r=dot(c,c);if(r>1.)discard;float k=(1.-r);k*=k;float n=texture(uN,c*.12+a).r;k*=smoothstep(.15,.75,n+k*.5)*a;o=vec4(tone(vec3(2.3,2.35,2.4))*k,k);}';
+/* maths */
+const mul=(a,b)=>{const o=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++)for(let k=0;k<4;k++)o[i*4+j]+=b[i*4+k]*a[k*4+j];return o},
+crs=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],dt=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],
+look=(e,c)=>{const z=nrm(e.map((x,i)=>x-c[i])),x=nrm(crs([0,1,0],z)),y=crs(z,x);return new Float32Array([x[0],y[0],z[0],0,x[1],y[1],z[1],0,x[2],y[2],z[2],0,-dt(x,e),-dt(y,e),-dt(z,e),1])},
+inv=m=>{const a=Array.from({length:4},(_,r)=>[...Array(4)].map((_,c)=>m[c*4+r]).concat([0,1,2,3].map(c=>+(c==r))));for(let i=0;i<4;i++){let p=i;for(let r=i;r<4;r++)if(Math.abs(a[r][i])>Math.abs(a[p][i]))p=r;[a[i],a[p]]=[a[p],a[i]];const d=a[i][i];a[i]=a[i].map(x=>x/d);for(let r=0;r<4;r++)if(r!=i){const f=a[r][i];a[r]=a[r].map((x,c)=>x-f*a[i][c])}}const o=new Float32Array(16);for(let r=0;r<4;r++)for(let c=0;c<4;c++)o[c*4+r]=a[r][c+4];return o},
+ss=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
+let sd=11;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
+const hs=(x,y)=>{let h=Math.imul(x|0,374761393)+Math.imul(y|0,668265263);h=Math.imul(h^h>>>13,1274126177);return((h^h>>>16)>>>0)/4294967296},
+vn=(x,y,p)=>{const i=Math.floor(x),j=Math.floor(y),f=ss(0,1,x-i),g=ss(0,1,y-j),q=p?(a=>((a%p)+p)%p):a=>a;return mix(mix(hs(q(i),q(j)),hs(q(i+1),q(j)),f),mix(hs(q(i),q(j+1)),hs(q(i+1),q(j+1)),f),g)},
+fbm=(x,y,o=4)=>{let a=.5,s=0;for(let i=0;i<o;i++){s+=a*vn(x,y);x*=2.03;y*=2.03;a*=.5}return s};
+const PR={};let SMT,SFB,SMM,sheet,wm,isl,brd,fin,PALM=[],VP=new Float32Array(16),EYE=[0,4,36],cam=null,W=0,HH=0,SP=13,SL=[];
+function prog(v,f){const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))console.error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))console.error(gl.getProgramInfoLog(p));const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const a=gl.getActiveUniform(p,i).name;u[a.replace('[0]','')]=gl.getUniformLocation(p,a)}return{p,u}}
+function mesh(vs,ix,inst){const a=gl.createVertexArray();gl.bindVertexArray(a);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(vs),gl.STATIC_DRAW);[[0,3,0],[1,3,12],[2,2,24]].forEach(([l,n,o])=>{gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,32,o)});
+ gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(ix),gl.STATIC_DRAW);const m={a,n:ix.length,c:0};
+ if(inst){gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(inst),gl.STATIC_DRAW);[3,4].forEach((l,k)=>{gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,4,gl.FLOAT,false,32,k*16);gl.vertexAttribDivisor(l,1)});m.c=inst.length/8}return m}
+const tube=(V,I,a,b,r,r2=r,n=7)=>{const d=nrm(b.map((x,i)=>x-a[i])),s=nrm(crs(d,Math.abs(d[1])>.9?[1,0,0]:[0,1,0])),t=crs(d,s),k=V.length/8;for(let i=0;i<=n;i++){const q=i/n*6.2832,c=Math.cos(q),w=Math.sin(q),N=s.map((x,j)=>x*c+t[j]*w);V.push(...a.map((x,j)=>x+N[j]*r),...N,i/n,0,...b.map((x,j)=>x+N[j]*r2),...N,i/n,1)}for(let i=0;i<n;i++){const e=k+i*2;I.push(e,e+1,e+2,e+1,e+3,e+2)}},
+grid=(I,k,a,b)=>{for(let i=0;i<a;i++)for(let j=0;j<b;j++){const e=k+i*(b+1)+j;I.push(e,e+1,e+b+1,e+1,e+b+2,e+b+1)}};
+/* half width of a board at height y, 0 to 4.2 */
+const bw=y=>{const t=y/4.2;return .56*Math.pow(Math.sin(Math.PI*Math.min(1,Math.pow(t,.80)*.955+.045)),.58)*(t<.02?.6:1)};
+function build(){
+ Object.assign(PR,{sky:prog(V0,F0),sea:prog(V1,F1),wav:prog(V2,F2),obj:prog(V3,F3),isl:prog(V4,F4),brd:prog(V5,F5),spr:prog(V6,F6)});
+ /* one tiling texture: height, slopes, foam lace */
+ {const n=256,h=new Float32Array(n*n),d=new Uint8Array(n*n*4),c=14,pt=[];for(let i=0;i<c*c;i++)pt.push([hs(i,91),hs(i,17)]);for(let j=0;j<n;j++)for(let i=0;i<n;i++){let a=.5,s=0,f=5;for(let o=0;o<5;o++){s+=a*vn(i/n*f+o*7,j/n*f+o*3,0+f);f*=2;a*=.52}h[j*n+i]=s}
+  for(let j=0;j<n;j++)for(let i=0;i<n;i++){const g=(x,y)=>h[((y+n)%n)*n+(x+n)%n],k=(j*n+i)*4,wx=(g(i,j)-.5)*1.5,x=i/n*c+wx,y=j/n*c+(g(i+90,j+50)-.5)*1.5,X=Math.floor(x),Y=Math.floor(y);let f1=9,f2=9;for(let b=-1;b<2;b++)for(let a=-1;a<2;a++){const p=pt[((Y+b+c)%c)*c+(X+a+c)%c],e=Math.hypot(X+a+p[0]-x,Y+b+p[1]-y);if(e<f1){f2=f1;f1=e}else if(e<f2)f2=e}
+   d[k]=Math.min(255,Math.max(0,(h[j*n+i]-.5)*1.5*255+128));d[k+1]=Math.min(255,Math.max(0,(g(i+1,j)-g(i-1,j))*1400+128));d[k+2]=Math.min(255,Math.max(0,(g(i,j+1)-g(i,j-1))*1400+128));d[k+3]=255*Math.pow(1-Math.min(1,(f2-f1)*1.6),1.5)}
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,n,n,0,gl.RGBA,gl.UNSIGNED_BYTE,d);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const x=gl.getExtension('EXT_texture_filter_anisotropic');x&&gl.texParameterf(gl.TEXTURE_2D,x.TEXTURE_MAX_ANISOTROPY_EXT,4);gl.activeTexture(gl.TEXTURE0)}
+ {const V=[],I=[],zs=[];for(let i=0;i<=40;i++)zs.push(64-i*1.6);zs.push(-60,-200,-1400);zs.forEach(z=>[-1500,1500].forEach(x=>V.push(x,0,z,0,1,0,0,0)));for(let i=0;i<zs.length-1;i++){const e=i*2;I.push(e,e+1,e+2,e+1,e+3,e+2)}sheet=mesh(V,I)}
+ {const a=300,b=78,V=[],I=[];for(let i=0;i<=a;i++)for(let j=0;j<=b;j++)V.push(i/a,j/b,0,0,1,0,0,0);grid(I,0,a,b);wm=mesh(V,I)}
+ /* limestone islands */
+ {const V=[],I=[];for(const[cx,cz,R,H,q]of[[-190,-330,58,92,1],[-118,-420,40,70,2],[-262,-400,66,60,3],[150,-390,50,104,4],[222,-350,62,66,5],[300,-460,90,84,6],[30,-620,60,58,7],[-30,-700,110,44,8]]){const n=80,k=V.length/8,f=(i,j)=>{const x=(i/n*2-1)*1.25,z=(j/n*2-1)*1.25,r=Math.hypot(x,z)*(1+.55*(fbm(x*2.2+q*9+20,z*2.2+q*5+20,3)-.45));const e=1-Math.pow(r,2.6),t=.62+.75*fbm(x*2.7+q*3+30,z*2.7+30,4);return[cx+x*R,e>0?Math.pow(e,.42)*t*H-2:-2+e*6,cz+z*R*.7]};for(let i=0;i<=n;i++)for(let j=0;j<=n;j++){const p=f(i,j),a=f(i+1.5,j),b=f(i-1.5,j),c=f(i,j+1.5),d=f(i,j-1.5);let N=nrm(crs(c.map((x,o)=>x-d[o]),a.map((x,o)=>x-b[o])));V.push(...p,...N,0,0)}grid(I,k,n,n)}isl=mesh(V,I)}
+ /* palms, trunk curves with height */
+ {const S=[[-13.4,25.5,10.6,.34,.4],[-16.6,22.5,12.4,.22,1.9],[-18.4,28,9.2,.42,3.1],[18.4,24,11.4,-.30,2.2],[19.6,28,8.2,-.30,.7],[23.5,20.5,12.8,-.16,4.4]],A=[],Bk=[];S.forEach(([x,z,s,l,r],i)=>{const y=(z-12)*.055-.15;A.push(x,y,z,s,0,i*.17,l,2);Bk.push(x,y,z,s,0,i*.17,l,3)});
+  let V=[],I=[];for(let i=0;i<14;i++)tube(V,I,[0,i/14,0],[0,(i+1)/14,0],.026-.010*i/14+(i?0:.012),.025-.010*(i+1)/14,9);PALM.push(mesh(V,I,A));V=[];I=[];for(let f=0;f<21;f++){const a=f*2.399,e=1.2-f*.092,k=V.length/8;for(let i=0;i<=9;i++){const t=i/9,r=t*.46,c=[Math.cos(a)*r*Math.cos(e*.5)*1.2,1+Math.sin(e)*.34*t-.46*t*t,Math.sin(a)*r*Math.cos(e*.5)*1.2],w=.082,sx=-Math.sin(a),sz=Math.cos(a);for(let q=0;q<3;q++){const s=q-1;V.push(c[0]+sx*w*s,c[1]-Math.abs(s)*.034,c[2]+sz*w*s,...nrm([sx*s*.5,1,sz*s*.5]),q/2,t)}}grid(I,k,9,2)}
+  for(let c=0;c<4;c++){const a=c*1.7,b=[Math.cos(a)*.03,.965,Math.sin(a)*.03];for(let s=0;s<1;s++)tube(V,I,b,[b[0]*1.7,b[1]-.035,b[2]*1.7],.016,.012,6)}PALM.push(mesh(V,I,Bk))}
+ /* surfboard */
+ {const V=[],I=[],n=44,m=24,f=(i,j)=>{const y=i/n*4.2,a=j/m*6.28319,b=bw(y),t=.065*Math.pow(Math.max(0,Math.sin(Math.PI*Math.min(1,i/n*.96+.02))),.5),c=Math.cos(a),s=Math.sin(a),rk=.17*Math.pow(Math.max(0,(y-2.2)/2),2)+.05*Math.pow(Math.max(0,(1.1-y)),2);return[b*Math.sign(c)*Math.pow(Math.abs(c),.8),y,t*s*(1-.25*Math.abs(c))+rk]};for(let i=0;i<=n;i++)for(let j=0;j<=m;j++){const p=f(i,j),a=f(Math.min(i+.5,n),j),b=f(Math.max(i-.5,0),j),c=f(i,j+.4),d=f(i,j-.4);V.push(...p,...nrm(crs(c.map((x,o)=>x-d[o]),a.map((x,o)=>x-b[o]))),0,0)}grid(I,0,n,m);brd=mesh(V,I)}
+ {const V=[],I=[];for(const s of[-1,1]){const k=V.length/8;[[0,.22,.0],[0,.72,.0],[0,.30,-.42],[0,.16,-.44]].forEach(p=>V.push(s*.012,p[1],p[2],s,0,0,0,0));I.push(k,k+1,k+2,k,k+2,k+3)}fin=mesh(V,I)}
+ SMT=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,SMT);gl.texImage2D(gl.TEXTURE_2D,0,gl.DEPTH_COMPONENT24,2048,2048,0,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,null);for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_COMPARE_MODE,gl.COMPARE_REF_TO_TEXTURE],[gl.TEXTURE_COMPARE_FUNC,gl.LEQUAL]])gl.texParameteri(gl.TEXTURE_2D,a,b);SFB=gl.createFramebuffer();
+ {const c=[0,0,27],v=look(c.map((x,i)=>x+SUN[i]*60),c),r=26,n=5,f=130;SMM=mul(new Float32Array([1/r,0,0,0,0,1/r,0,0,0,0,-2/(f-n),0,0,0,-(f+n)/(f-n),1]),v)}
+}
+/* the six years of one country, as heights, curl and broken water */
+let HS=new Float32Array(6),KS=new Float32Array(6),FS=new Float32Array(6),WX=[0,1,1e4,0],TOP=13;
+function load(i){if(i<0){HS.fill(8.2);KS.set([.75,.75,.75,.75,.75,.75]);FS.fill(.10);return}const a=B[i].applications,m=Math.max(...a);a.forEach((x,j)=>{HS[j]=TOP*x/m;const c=j?x/a[j-1]-1:0;FS[j]=c<-.03?Math.min(1,.45-c*1.25):.04;KS[j]=c<-.03?.95:.34})}
+const at=(a,x)=>{const q=Math.min(4.9999,Math.max(0,(x-WX[0])/WX[1])),i=Math.floor(q);return mix(a[i],a[i+1],ss(0,1,q-i))},
+hg=x=>{let h=at(HS,x)*(1+.05*Math.sin(x*.31+T()*.5)+.03*Math.sin(x*.83-T()*.7));h*=1-ss(WX[2],WX[2]+WX[1]*.75,x);if(WX[3])h*=ss(WX[0]-WX[1]*.9,WX[0]-.3,x)*(1-ss(WX[0]+WX[1]*5.2,WX[0]+WX[1]*5.95,x));return h},
+T=()=>now%1000,cr=x=>Math.min(1,Math.max(0,at(KS,x)+.13*Math.sin(x*.33+T()*.8)+.07*Math.sin(x*.9-T()*1.1))),
+wp=(x,u)=>{const k=cr(x),q=u*13,i=Math.floor(q),f=q-i,g=j=>{j=Math.min(13,Math.max(0,j));return[mix(C0[j][0],C1[j][0],k),mix(C0[j][1],C1[j][1],k)]},[a,b,c,d]=[g(i-1),g(i),g(i+1),g(i+2)],h=hg(x),r=[0,1].map(o=>.5*(2*b[o]+(c[o]-a[o])*f+(2*a[o]-5*b[o]+4*c[o]-d[o])*f*f+(3*b[o]-a[o]-3*c[o]+d[o])*f*f*f)*h);return[x,Math.max(r[1],0)+.02,r[0]+Math.sin(x*.13+1)*.9+Math.sin(x*.41)*.25]};
+function use(q,o={}){gl.useProgram(q.p);const u=q.u,f=(n,x)=>u[n]&&gl.uniform1f(u[n],x);gl.uniformMatrix4fv(u.uVP,false,o.vp||VP);u.uSM&&gl.uniformMatrix4fv(u.uSM,false,SMM);u.uE&&gl.uniform3fv(u.uE,EYE);f('uT',o.t??T());f('uShore',12);f('uSh',mode=='beach'?1:0);f('uP',o.p||0);u.uN&&gl.uniform1i(u.uN,1);u.uS&&gl.uniform1i(u.uS,0);u.uHs&&gl.uniform1fv(u.uHs,HS);u.uKs&&gl.uniform1fv(u.uKs,KS);u.uFs&&gl.uniform1fv(u.uFs,FS);u.uW&&gl.uniform4fv(u.uW,WX);return u}
+const draw=m=>{gl.bindVertexArray(m.a);m.c?gl.drawElementsInstanced(gl.TRIANGLES,m.n,gl.UNSIGNED_INT,0,m.c):gl.drawElements(gl.TRIANGLES,m.n,gl.UNSIGNED_INT,0)};
+const M=(x,y,z,s=1,t=[0,0,0])=>new Float32Array([x[0]*s,x[1]*s,x[2]*s,0,y[0]*s,y[1]*s,y[2]*s,0,z[0]*s,z[1]*s,z[2]*s,0,...t,1]);
+const LIFT=new Float32Array(6),BX=i=>(i-2.5)*(W<760?1.06:2.62);
+function boardM(i){const l=LIFT[i],a=(i%2?-.05:.05)+(i-2.5)*.022,b=-.10-.02*(i%3),q=[.12,-.1,.06,-.05,.1,-.12][i]+l*Math.sin(now*2.2)*.12;let x=[Math.cos(a)*Math.cos(q),Math.sin(a),-Math.sin(q)],y=nrm([-Math.sin(a),1,b]);const z=nrm(crs(x,y));x=crs(y,z);return M(x,y,z,W<760?.80:1,[BX(i),(23-12)*.055-.52+l*.55,23+[.2,-.3,.1,-.1,.3,-.2][i]])}
+function boards(o){const u=use(PR.brd,o);for(let i=0;i<6;i++){gl.uniformMatrix4fv(u.uM,false,boardM(i));u.uGl&&gl.uniform1f(u.uGl,LIFT[i]*.12);u.uId&&gl.uniform1f(u.uId,i);draw(brd);u.uId&&gl.uniform1f(u.uId,9);draw(fin)}}
+function shadowPass(){gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,null);gl.bindFramebuffer(gl.FRAMEBUFFER,SFB);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,SMT,0);gl.drawBuffers([gl.NONE]);gl.viewport(0,0,2048,2048);gl.enable(gl.DEPTH_TEST);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT);use(PR.obj,{vp:SMM,p:1});PALM.forEach(draw);boards({vp:SMM,p:1});gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.bindTexture(gl.TEXTURE_2D,SMT)}
+let res=.8,ft=0,fn=0,fast=0;function tune(d){if(d<=0||d>=.1)return;ft+=d;if(++fn<24)return;const a=ft/fn;ft=fn=0;if(a>.030&&res>.5){res=Math.max(.5,res*(a>.045?.75:.87));fast=-6}else if(a<.0185&&res<1&&++fast>3){res=Math.min(1,res*1.12);fast=0}}
+const RT=7.4,LEN=5,prj=(x,y,z,w,h)=>{const a=q=>VP[q]*x+VP[4+q]*y+VP[8+q]*z+VP[12+q],k=a(3);return[(a(0)/k*.5+.5)*w,(.5-a(1)/k*.5)*h,k]};
+let RB={x:0,u:.80,on:0};
+function frame(ms){requestAnimationFrame(frame);if(!gl||(window.scrollY>innerHeight&&!pub))return;const pt=now;now=ms/1e3;const dl=Math.min(.1,Math.max(0,now-pt)),w=cv.clientWidth,h=cv.clientHeight;if(!w||!h)return;tune(dl);const dpr=Math.min(devicePixelRatio||1,1.5)*res;if(cv.width!=Math.round(w*dpr)||cv.height!=Math.round(h*dpr)){cv.width=Math.round(w*dpr);cv.height=Math.round(h*dpr)}if(W!=w||HH!=h){cam=null;W=w;HH=h}
+ const tall=w<760,V=tall?.95:.74,tv=Math.tan(V/2),th=tv*w/h;SP=tall?5.6:13;TOP=tall?11:13;
+ let e,c,R;
+ if(mode=='beach'){WX=[-40,20,1e4,0];R=[-62,62];const s=still?0:1;e=[Math.sin(now*.13)*.7*s,3.25+Math.sin(now*.31)*.08*s,tall?36.5:37.5];c=[Math.sin(now*.13)*.25*s,tall?6.4:3.55,0];for(let i=0;i<6;i++)LIFT[i]+=((i==hov?1:0)-LIFT[i])*Math.min(1,dl*9);RB.on=0}
+ else{const t=now-t0,g=mode=='ride'?Math.min(1,t/RT):1,q=g*LEN;const X0=-2.5*SP;WX=[X0,SP,mode=='ride'?X0+q*SP+.5:1e4,1];if(sel>=0)load(sel);RB.x=X0+Math.min(q,4.93)*SP+.01;const p=wp(RB.x,.80);RB.on=mode=='ride'?Math.min(1,t*2):1;R=[X0-SP,X0+SP*6];
+  const y=Math.min(5,q),i=Math.min(4,Math.floor(y)),a=B[sel].applications;if(mode=='ride'){$('#cnt').textContent=nf(mix(a[i],a[i+1],ss(0,1,y-i)));$('#cap').textContent=`students from ${K[sel]} applied in ${2021+Math.round(y)}`}
+  const wd=SP*2.5+(tall?3.4:7),D1=wd/th+3,z1=[0,tall?7:8.5,D1],vis=2*tv*D1,r1=mode=='done'?1:ss(.93,1.0,g)*.0,hh=hg(RB.x);
+  const near=tall?27:25,e0=[RB.x+(tall?1:3.4),3.3+hh*.30,near],c0=[RB.x+(tall?.6:2.6),Math.max(3.1,hh*.52)+(tall?2.6:1.0),0],cw=[0,vis*(tall?.17:.235)+.4,0];
+  e=mode=='done'?z1:e0;c=mode=='done'?cw:c0;
+  if(mode=='ride'&&t>RT+.35)finish()}
+ if(!cam||mode=='beach')cam=[...e,...c];else{const q=1-Math.exp(-dl*(mode=='done'?2.6:5));cam=cam.map((x,i)=>x+([...e,...c][i]-x)*q)}
+ EYE=cam.slice(0,3);const P=new Float32Array([1/th,0,0,0,0,1/tv,0,0,0,0,-1.0008,-1,0,0,-.8003,0]);VP=mul(P,look(EYE,cam.slice(3)));
+ gl.viewport(0,0,cv.width,cv.height);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,SMT);gl.disable(gl.CULL_FACE);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.depthMask(true);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);
+ if(mode=='beach'){boards();use(PR.obj);PALM.forEach(draw)}
+ else{const p=wp(RB.x,.80),a=wp(RB.x,.77),b=wp(RB.x,.83),f=wp(RB.x+.5,.80),k=wp(RB.x-.5,.80);let y=nrm(f.map((x,i)=>x-k[i]));const dn=nrm(b.map((x,i)=>x-a[i]));let n=nrm(crs(dn,y));const wob=still?0:Math.sin(now*2.1)*.07,fall=mode=='done'||now-t0>RT*.9?Math.min(1,Math.max(0,-B[sel].change*1.7))*ss(RT*.86,RT,mode=='done'?RT:now-t0):0;y=nrm(y.map((x,i)=>x+dn[i]*(.16+wob)+[0,1,0][i]*fall*.75));let x=nrm(crs(y,n));const c1=Math.cos(.28+fall*1.0),s1=Math.sin(.28+fall*1.0);n=crs(x,y);const n2=n.map((q,i)=>q*c1+x[i]*s1),x2=crs(y,n2),s=tall?.85:1.35,o=p.map((q,i)=>q+n[i]*(.10+fall*.5)-y[i]*1.7*s);const u=use(PR.brd);gl.uniformMatrix4fv(u.uM,false,M(x2,y,n2,s,o));gl.uniform1f(u.uGl,0);gl.uniform1f(u.uId,sel);draw(brd);gl.uniform1f(u.uId,9);draw(fin)}
+ {const u=use(PR.wav);gl.uniform4f(u.uR,R[0],R[1],0,0);gl.uniform4f(u.uB,RB.x-.6,.80,0,mode=='beach'?0:RB.on);draw(wm)}
+ use(PR.isl);draw(isl);use(PR.sea);draw(sheet);
+ {const u=use(PR.sky);gl.uniformMatrix4fv(u.uI,false,inv(VP));gl.bindVertexArray(null);gl.drawArrays(gl.TRIANGLES,0,3)}
+ {const u=use(PR.spr);gl.uniform4f(u.uR,R[0],R[1],0,0);gl.uniform4f(u.uB,RB.x,.80,0,mode=='ride'?RB.on:mode=='done'?.35:0);gl.uniform1f(u.uA,1);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.bindVertexArray(null);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,900);gl.depthMask(true);gl.disable(gl.BLEND)}
+ if(mode=='beach'){if(!tall)pb.forEach((b,i)=>{const p=prj(BX(i),.05,23,w,h);b.style.transform=`translate(${p[0].toFixed(1)}px,${Math.min(h-30,p[1]+58).toFixed(1)}px) translate(-50%,-50%)`;b.classList.toggle('on',i==hov)});SL=K.map((_,i)=>prj(BX(i),2.2,23,w,h))}
+ else yrs.forEach(([a,b],i)=>{const x=WX[0]+i*SP,hh=TOP*B[sel].applications[i]/Math.max(...B[sel].applications),p=prj(x,-.0,hh*1.05+(tall?3:6.5),w,h),q=prj(x,hh*1.06+.5,0,w,h),on=mode=='done'?1:+(x<RB.x+2);a.style.opacity=on;b.style.opacity=mode=='done'?1:0;a.style.transform=`translate(${(mode=='done'?q:p)[0].toFixed(1)}px,${p[1].toFixed(1)}px) translate(-50%,0)`;b.style.transform=`translate(${q[0].toFixed(1)}px,${q[1].toFixed(1)}px) translate(-50%,-100%)`});
+}
+const hit=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=-1;SL.forEach((p,i)=>{const s=HH/(2*Math.tan((W<760?.95:.74)/2)*p[2]);if(Math.abs(p[0]-x)<.7*s&&Math.abs(p[1]-y)<2.3*s)b=i});return b};
+cv.onpointermove=e=>{if(mode!='beach')return;hov=hit(e);cv.style.cursor=hov<0?'':'pointer'};cv.onclick=e=>{if(mode!='beach')return;const i=hit(e);if(i>=0)ride(i)};
+if(gl){W=cv.clientWidth;build();load(-1);shadowPass();cv.addEventListener('webglcontextlost',e=>{e.preventDefault();st.classList.add('no')});addEventListener('resize',()=>{W=cv.clientWidth;shadowPass()})}
+requestAnimationFrame(frame);
+window.demo={frame,ride,again:()=>$('#again').click(),pub:v=>pub=v,hover:i=>hov=i,state:()=>({mode,sel,cam,res})};
+</script>
+</body>
+</html>
